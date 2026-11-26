@@ -1,0 +1,15 @@
+{
+  "name": "codex-pixel-bridge",
+  "displayName": "Codex Pixel Watchtower Bridge",
+  "publisher": "local-watchtower",
+  "version": "0.1.1",
+  "description": "Local messaging bridge for Codex Pixel Watchtower.",
+  "engines": {"vscode": "^1.95.0"},
+  "categories": ["Other"],
+  "activationEvents": ["onStartupFinished", "onCommand:codexPixelBridge.status"],
+  "main": "./extension.js",
+  "extensionKind": ["ui"],
+  "contributes": {
+    "commands": [{"command": "codexPixelBridge.status", "title": "Codex Watchtower: Bridge Status"}]
+  }
+}

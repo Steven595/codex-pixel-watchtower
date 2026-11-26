@@ -1,0 +1,979 @@
+{
+  "frame_size": [
+    96,
+    96
+  ],
+  "frames_per_animation": 4,
+  "frame_duration_ms": 220,
+  "loop": 0,
+  "characters": [
+    {
+      "id": 1,
+      "avatar": "../avatars/avatar_01.png",
+      "work_gif": "work/avatar_01_coding.gif",
+      "work_apng": "work/avatar_01_coding.png",
+      "idle_gif": "idle/avatar_01.gif",
+      "idle_apng": "idle/avatar_01.png",
+      "work_role": "编码",
+      "work_frames": [
+        "frames/avatar_01/work/00.png",
+        "frames/avatar_01/work/01.png",
+        "frames/avatar_01/work/02.png",
+        "frames/avatar_01/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_01/idle/00.png",
+        "frames/avatar_01/idle/01.png",
+        "frames/avatar_01/idle/02.png",
+        "frames/avatar_01/idle/03.png"
+      ],
+      "english_name": "Alex"
+    },
+    {
+      "id": 2,
+      "avatar": "../avatars/avatar_02.png",
+      "work_gif": "work/avatar_02_research.gif",
+      "work_apng": "work/avatar_02_research.png",
+      "idle_gif": "idle/avatar_02.gif",
+      "idle_apng": "idle/avatar_02.png",
+      "work_role": "检索",
+      "work_frames": [
+        "frames/avatar_02/work/00.png",
+        "frames/avatar_02/work/01.png",
+        "frames/avatar_02/work/02.png",
+        "frames/avatar_02/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_02/idle/00.png",
+        "frames/avatar_02/idle/01.png",
+        "frames/avatar_02/idle/02.png",
+        "frames/avatar_02/idle/03.png"
+      ],
+      "english_name": "Blake"
+    },
+    {
+      "id": 3,
+      "avatar": "../avatars/avatar_03.png",
+      "work_gif": "work/avatar_03_writing.gif",
+      "work_apng": "work/avatar_03_writing.png",
+      "idle_gif": "idle/avatar_03.gif",
+      "idle_apng": "idle/avatar_03.png",
+      "work_role": "写作",
+      "work_frames": [
+        "frames/avatar_03/work/00.png",
+        "frames/avatar_03/work/01.png",
+        "frames/avatar_03/work/02.png",
+        "frames/avatar_03/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_03/idle/00.png",
+        "frames/avatar_03/idle/01.png",
+        "frames/avatar_03/idle/02.png",
+        "frames/avatar_03/idle/03.png"
+      ],
+      "english_name": "Casey"
+    },
+    {
+      "id": 4,
+      "avatar": "../avatars/avatar_04.png",
+      "work_gif": "work/avatar_04_design.gif",
+      "work_apng": "work/avatar_04_design.png",
+      "idle_gif": "idle/avatar_04.gif",
+      "idle_apng": "idle/avatar_04.png",
+      "work_role": "设计",
+      "work_frames": [
+        "frames/avatar_04/work/00.png",
+        "frames/avatar_04/work/01.png",
+        "frames/avatar_04/work/02.png",
+        "frames/avatar_04/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_04/idle/00.png",
+        "frames/avatar_04/idle/01.png",
+        "frames/avatar_04/idle/02.png",
+        "frames/avatar_04/idle/03.png"
+      ],
+      "english_name": "Dylan"
+    },
+    {
+      "id": 5,
+      "avatar": "../avatars/avatar_05.png",
+      "work_gif": "work/avatar_05_testing.gif",
+      "work_apng": "work/avatar_05_testing.png",
+      "idle_gif": "idle/avatar_05.gif",
+      "idle_apng": "idle/avatar_05.png",
+      "work_role": "测试",
+      "work_frames": [
+        "frames/avatar_05/work/00.png",
+        "frames/avatar_05/work/01.png",
+        "frames/avatar_05/work/02.png",
+        "frames/avatar_05/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_05/idle/00.png",
+        "frames/avatar_05/idle/01.png",
+        "frames/avatar_05/idle/02.png",
+        "frames/avatar_05/idle/03.png"
+      ],
+      "english_name": "Elliot"
+    },
+    {
+      "id": 6,
+      "avatar": "../avatars/avatar_06.png",
+      "work_gif": "work/avatar_06_review.gif",
+      "work_apng": "work/avatar_06_review.png",
+      "idle_gif": "idle/avatar_06.gif",
+      "idle_apng": "idle/avatar_06.png",
+      "work_role": "审查",
+      "work_frames": [
+        "frames/avatar_06/work/00.png",
+        "frames/avatar_06/work/01.png",
+        "frames/avatar_06/work/02.png",
+        "frames/avatar_06/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_06/idle/00.png",
+        "frames/avatar_06/idle/01.png",
+        "frames/avatar_06/idle/02.png",
+        "frames/avatar_06/idle/03.png"
+      ],
+      "english_name": "Finley"
+    },
+    {
+      "id": 7,
+      "avatar": "../avatars/avatar_07.png",
+      "work_gif": "work/avatar_07_planning.gif",
+      "work_apng": "work/avatar_07_planning.png",
+      "idle_gif": "idle/avatar_07.gif",
+      "idle_apng": "idle/avatar_07.png",
+      "work_role": "规划",
+      "work_frames": [
+        "frames/avatar_07/work/00.png",
+        "frames/avatar_07/work/01.png",
+        "frames/avatar_07/work/02.png",
+        "frames/avatar_07/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_07/idle/00.png",
+        "frames/avatar_07/idle/01.png",
+        "frames/avatar_07/idle/02.png",
+        "frames/avatar_07/idle/03.png"
+      ],
+      "english_name": "Gray"
+    },
+    {
+      "id": 8,
+      "avatar": "../avatars/avatar_08.png",
+      "work_gif": "work/avatar_08_building.gif",
+      "work_apng": "work/avatar_08_building.png",
+      "idle_gif": "idle/avatar_08.gif",
+      "idle_apng": "idle/avatar_08.png",
+      "work_role": "构建",
+      "work_frames": [
+        "frames/avatar_08/work/00.png",
+        "frames/avatar_08/work/01.png",
+        "frames/avatar_08/work/02.png",
+        "frames/avatar_08/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_08/idle/00.png",
+        "frames/avatar_08/idle/01.png",
+        "frames/avatar_08/idle/02.png",
+        "frames/avatar_08/idle/03.png"
+      ],
+      "english_name": "Harper"
+    },
+    {
+      "id": 9,
+      "avatar": "../avatars/avatar_09.png",
+      "work_gif": "work/avatar_09_analysis.gif",
+      "work_apng": "work/avatar_09_analysis.png",
+      "idle_gif": "idle/avatar_09.gif",
+      "idle_apng": "idle/avatar_09.png",
+      "work_role": "分析",
+      "work_frames": [
+        "frames/avatar_09/work/00.png",
+        "frames/avatar_09/work/01.png",
+        "frames/avatar_09/work/02.png",
+        "frames/avatar_09/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_09/idle/00.png",
+        "frames/avatar_09/idle/01.png",
+        "frames/avatar_09/idle/02.png",
+        "frames/avatar_09/idle/03.png"
+      ],
+      "english_name": "Indigo"
+    },
+    {
+      "id": 10,
+      "avatar": "../avatars/avatar_10.png",
+      "work_gif": "work/avatar_10_communication.gif",
+      "work_apng": "work/avatar_10_communication.png",
+      "idle_gif": "idle/avatar_10.gif",
+      "idle_apng": "idle/avatar_10.png",
+      "work_role": "协作",
+      "work_frames": [
+        "frames/avatar_10/work/00.png",
+        "frames/avatar_10/work/01.png",
+        "frames/avatar_10/work/02.png",
+        "frames/avatar_10/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_10/idle/00.png",
+        "frames/avatar_10/idle/01.png",
+        "frames/avatar_10/idle/02.png",
+        "frames/avatar_10/idle/03.png"
+      ],
+      "english_name": "Jordan"
+    },
+    {
+      "id": 11,
+      "avatar": "../avatars/avatar_11.png",
+      "work_gif": "work/avatar_11_debugging.gif",
+      "work_apng": "work/avatar_11_debugging.png",
+      "idle_gif": "idle/avatar_11.gif",
+      "idle_apng": "idle/avatar_11.png",
+      "work_role": "调试",
+      "work_frames": [
+        "frames/avatar_11/work/00.png",
+        "frames/avatar_11/work/01.png",
+        "frames/avatar_11/work/02.png",
+        "frames/avatar_11/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_11/idle/00.png",
+        "frames/avatar_11/idle/01.png",
+        "frames/avatar_11/idle/02.png",
+        "frames/avatar_11/idle/03.png"
+      ],
+      "english_name": "Kai"
+    },
+    {
+      "id": 12,
+      "avatar": "../avatars/avatar_12.png",
+      "work_gif": "work/avatar_12_coding.gif",
+      "work_apng": "work/avatar_12_coding.png",
+      "idle_gif": "idle/avatar_12.gif",
+      "idle_apng": "idle/avatar_12.png",
+      "work_role": "编码",
+      "work_frames": [
+        "frames/avatar_12/work/00.png",
+        "frames/avatar_12/work/01.png",
+        "frames/avatar_12/work/02.png",
+        "frames/avatar_12/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_12/idle/00.png",
+        "frames/avatar_12/idle/01.png",
+        "frames/avatar_12/idle/02.png",
+        "frames/avatar_12/idle/03.png"
+      ],
+      "english_name": "Logan"
+    },
+    {
+      "id": 13,
+      "avatar": "../avatars/avatar_13.png",
+      "work_gif": "work/avatar_13_research.gif",
+      "work_apng": "work/avatar_13_research.png",
+      "idle_gif": "idle/avatar_13.gif",
+      "idle_apng": "idle/avatar_13.png",
+      "work_role": "检索",
+      "work_frames": [
+        "frames/avatar_13/work/00.png",
+        "frames/avatar_13/work/01.png",
+        "frames/avatar_13/work/02.png",
+        "frames/avatar_13/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_13/idle/00.png",
+        "frames/avatar_13/idle/01.png",
+        "frames/avatar_13/idle/02.png",
+        "frames/avatar_13/idle/03.png"
+      ],
+      "english_name": "Morgan"
+    },
+    {
+      "id": 14,
+      "avatar": "../avatars/avatar_14.png",
+      "work_gif": "work/avatar_14_writing.gif",
+      "work_apng": "work/avatar_14_writing.png",
+      "idle_gif": "idle/avatar_14.gif",
+      "idle_apng": "idle/avatar_14.png",
+      "work_role": "写作",
+      "work_frames": [
+        "frames/avatar_14/work/00.png",
+        "frames/avatar_14/work/01.png",
+        "frames/avatar_14/work/02.png",
+        "frames/avatar_14/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_14/idle/00.png",
+        "frames/avatar_14/idle/01.png",
+        "frames/avatar_14/idle/02.png",
+        "frames/avatar_14/idle/03.png"
+      ],
+      "english_name": "Noah"
+    },
+    {
+      "id": 15,
+      "avatar": "../avatars/avatar_15.png",
+      "work_gif": "work/avatar_15_design.gif",
+      "work_apng": "work/avatar_15_design.png",
+      "idle_gif": "idle/avatar_15.gif",
+      "idle_apng": "idle/avatar_15.png",
+      "work_role": "设计",
+      "work_frames": [
+        "frames/avatar_15/work/00.png",
+        "frames/avatar_15/work/01.png",
+        "frames/avatar_15/work/02.png",
+        "frames/avatar_15/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_15/idle/00.png",
+        "frames/avatar_15/idle/01.png",
+        "frames/avatar_15/idle/02.png",
+        "frames/avatar_15/idle/03.png"
+      ],
+      "english_name": "Oliver"
+    },
+    {
+      "id": 16,
+      "avatar": "../avatars/avatar_16.png",
+      "work_gif": "work/avatar_16_testing.gif",
+      "work_apng": "work/avatar_16_testing.png",
+      "idle_gif": "idle/avatar_16.gif",
+      "idle_apng": "idle/avatar_16.png",
+      "work_role": "测试",
+      "work_frames": [
+        "frames/avatar_16/work/00.png",
+        "frames/avatar_16/work/01.png",
+        "frames/avatar_16/work/02.png",
+        "frames/avatar_16/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_16/idle/00.png",
+        "frames/avatar_16/idle/01.png",
+        "frames/avatar_16/idle/02.png",
+        "frames/avatar_16/idle/03.png"
+      ],
+      "english_name": "Parker"
+    },
+    {
+      "id": 17,
+      "avatar": "../avatars/avatar_17.png",
+      "work_gif": "work/avatar_17_review.gif",
+      "work_apng": "work/avatar_17_review.png",
+      "idle_gif": "idle/avatar_17.gif",
+      "idle_apng": "idle/avatar_17.png",
+      "work_role": "审查",
+      "work_frames": [
+        "frames/avatar_17/work/00.png",
+        "frames/avatar_17/work/01.png",
+        "frames/avatar_17/work/02.png",
+        "frames/avatar_17/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_17/idle/00.png",
+        "frames/avatar_17/idle/01.png",
+        "frames/avatar_17/idle/02.png",
+        "frames/avatar_17/idle/03.png"
+      ],
+      "english_name": "Quinn"
+    },
+    {
+      "id": 18,
+      "avatar": "../avatars/avatar_18.png",
+      "work_gif": "work/avatar_18_planning.gif",
+      "work_apng": "work/avatar_18_planning.png",
+      "idle_gif": "idle/avatar_18.gif",
+      "idle_apng": "idle/avatar_18.png",
+      "work_role": "规划",
+      "work_frames": [
+        "frames/avatar_18/work/00.png",
+        "frames/avatar_18/work/01.png",
+        "frames/avatar_18/work/02.png",
+        "frames/avatar_18/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_18/idle/00.png",
+        "frames/avatar_18/idle/01.png",
+        "frames/avatar_18/idle/02.png",
+        "frames/avatar_18/idle/03.png"
+      ],
+      "english_name": "Riley"
+    },
+    {
+      "id": 19,
+      "avatar": "../avatars/avatar_19.png",
+      "work_gif": "work/avatar_19_building.gif",
+      "work_apng": "work/avatar_19_building.png",
+      "idle_gif": "idle/avatar_19.gif",
+      "idle_apng": "idle/avatar_19.png",
+      "work_role": "构建",
+      "work_frames": [
+        "frames/avatar_19/work/00.png",
+        "frames/avatar_19/work/01.png",
+        "frames/avatar_19/work/02.png",
+        "frames/avatar_19/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_19/idle/00.png",
+        "frames/avatar_19/idle/01.png",
+        "frames/avatar_19/idle/02.png",
+        "frames/avatar_19/idle/03.png"
+      ],
+      "english_name": "Sawyer"
+    },
+    {
+      "id": 20,
+      "avatar": "../avatars/avatar_20.png",
+      "work_gif": "work/avatar_20_analysis.gif",
+      "work_apng": "work/avatar_20_analysis.png",
+      "idle_gif": "idle/avatar_20.gif",
+      "idle_apng": "idle/avatar_20.png",
+      "work_role": "分析",
+      "work_frames": [
+        "frames/avatar_20/work/00.png",
+        "frames/avatar_20/work/01.png",
+        "frames/avatar_20/work/02.png",
+        "frames/avatar_20/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_20/idle/00.png",
+        "frames/avatar_20/idle/01.png",
+        "frames/avatar_20/idle/02.png",
+        "frames/avatar_20/idle/03.png"
+      ],
+      "english_name": "Taylor"
+    },
+    {
+      "id": 21,
+      "avatar": "../avatars/avatar_21.png",
+      "work_gif": "work/avatar_21_communication.gif",
+      "work_apng": "work/avatar_21_communication.png",
+      "idle_gif": "idle/avatar_21.gif",
+      "idle_apng": "idle/avatar_21.png",
+      "work_role": "协作",
+      "work_frames": [
+        "frames/avatar_21/work/00.png",
+        "frames/avatar_21/work/01.png",
+        "frames/avatar_21/work/02.png",
+        "frames/avatar_21/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_21/idle/00.png",
+        "frames/avatar_21/idle/01.png",
+        "frames/avatar_21/idle/02.png",
+        "frames/avatar_21/idle/03.png"
+      ],
+      "english_name": "Avery"
+    },
+    {
+      "id": 22,
+      "avatar": "../avatars/avatar_22.png",
+      "work_gif": "work/avatar_22_debugging.gif",
+      "work_apng": "work/avatar_22_debugging.png",
+      "idle_gif": "idle/avatar_22.gif",
+      "idle_apng": "idle/avatar_22.png",
+      "work_role": "调试",
+      "work_frames": [
+        "frames/avatar_22/work/00.png",
+        "frames/avatar_22/work/01.png",
+        "frames/avatar_22/work/02.png",
+        "frames/avatar_22/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_22/idle/00.png",
+        "frames/avatar_22/idle/01.png",
+        "frames/avatar_22/idle/02.png",
+        "frames/avatar_22/idle/03.png"
+      ],
+      "english_name": "Bailey"
+    },
+    {
+      "id": 23,
+      "avatar": "../avatars/avatar_23.png",
+      "work_gif": "work/avatar_23_coding.gif",
+      "work_apng": "work/avatar_23_coding.png",
+      "idle_gif": "idle/avatar_23.gif",
+      "idle_apng": "idle/avatar_23.png",
+      "work_role": "编码",
+      "work_frames": [
+        "frames/avatar_23/work/00.png",
+        "frames/avatar_23/work/01.png",
+        "frames/avatar_23/work/02.png",
+        "frames/avatar_23/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_23/idle/00.png",
+        "frames/avatar_23/idle/01.png",
+        "frames/avatar_23/idle/02.png",
+        "frames/avatar_23/idle/03.png"
+      ],
+      "english_name": "Cameron"
+    },
+    {
+      "id": 24,
+      "avatar": "../avatars/avatar_24.png",
+      "work_gif": "work/avatar_24_research.gif",
+      "work_apng": "work/avatar_24_research.png",
+      "idle_gif": "idle/avatar_24.gif",
+      "idle_apng": "idle/avatar_24.png",
+      "work_role": "检索",
+      "work_frames": [
+        "frames/avatar_24/work/00.png",
+        "frames/avatar_24/work/01.png",
+        "frames/avatar_24/work/02.png",
+        "frames/avatar_24/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_24/idle/00.png",
+        "frames/avatar_24/idle/01.png",
+        "frames/avatar_24/idle/02.png",
+        "frames/avatar_24/idle/03.png"
+      ],
+      "english_name": "Dakota"
+    },
+    {
+      "id": 25,
+      "avatar": "../avatars/avatar_25.png",
+      "work_gif": "work/avatar_25_writing.gif",
+      "work_apng": "work/avatar_25_writing.png",
+      "idle_gif": "idle/avatar_25.gif",
+      "idle_apng": "idle/avatar_25.png",
+      "work_role": "写作",
+      "work_frames": [
+        "frames/avatar_25/work/00.png",
+        "frames/avatar_25/work/01.png",
+        "frames/avatar_25/work/02.png",
+        "frames/avatar_25/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_25/idle/00.png",
+        "frames/avatar_25/idle/01.png",
+        "frames/avatar_25/idle/02.png",
+        "frames/avatar_25/idle/03.png"
+      ],
+      "english_name": "Emerson"
+    },
+    {
+      "id": 26,
+      "avatar": "../avatars/avatar_26.png",
+      "work_gif": "work/avatar_26_design.gif",
+      "work_apng": "work/avatar_26_design.png",
+      "idle_gif": "idle/avatar_26.gif",
+      "idle_apng": "idle/avatar_26.png",
+      "work_role": "设计",
+      "work_frames": [
+        "frames/avatar_26/work/00.png",
+        "frames/avatar_26/work/01.png",
+        "frames/avatar_26/work/02.png",
+        "frames/avatar_26/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_26/idle/00.png",
+        "frames/avatar_26/idle/01.png",
+        "frames/avatar_26/idle/02.png",
+        "frames/avatar_26/idle/03.png"
+      ],
+      "english_name": "Frankie"
+    },
+    {
+      "id": 27,
+      "avatar": "../avatars/avatar_27.png",
+      "work_gif": "work/avatar_27_testing.gif",
+      "work_apng": "work/avatar_27_testing.png",
+      "idle_gif": "idle/avatar_27.gif",
+      "idle_apng": "idle/avatar_27.png",
+      "work_role": "测试",
+      "work_frames": [
+        "frames/avatar_27/work/00.png",
+        "frames/avatar_27/work/01.png",
+        "frames/avatar_27/work/02.png",
+        "frames/avatar_27/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_27/idle/00.png",
+        "frames/avatar_27/idle/01.png",
+        "frames/avatar_27/idle/02.png",
+        "frames/avatar_27/idle/03.png"
+      ],
+      "english_name": "Hayden"
+    },
+    {
+      "id": 28,
+      "avatar": "../avatars/avatar_28.png",
+      "work_gif": "work/avatar_28_review.gif",
+      "work_apng": "work/avatar_28_review.png",
+      "idle_gif": "idle/avatar_28.gif",
+      "idle_apng": "idle/avatar_28.png",
+      "work_role": "审查",
+      "work_frames": [
+        "frames/avatar_28/work/00.png",
+        "frames/avatar_28/work/01.png",
+        "frames/avatar_28/work/02.png",
+        "frames/avatar_28/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_28/idle/00.png",
+        "frames/avatar_28/idle/01.png",
+        "frames/avatar_28/idle/02.png",
+        "frames/avatar_28/idle/03.png"
+      ],
+      "english_name": "Jamie"
+    },
+    {
+      "id": 29,
+      "avatar": "../avatars/avatar_29.png",
+      "work_gif": "work/avatar_29_planning.gif",
+      "work_apng": "work/avatar_29_planning.png",
+      "idle_gif": "idle/avatar_29.gif",
+      "idle_apng": "idle/avatar_29.png",
+      "work_role": "规划",
+      "work_frames": [
+        "frames/avatar_29/work/00.png",
+        "frames/avatar_29/work/01.png",
+        "frames/avatar_29/work/02.png",
+        "frames/avatar_29/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_29/idle/00.png",
+        "frames/avatar_29/idle/01.png",
+        "frames/avatar_29/idle/02.png",
+        "frames/avatar_29/idle/03.png"
+      ],
+      "english_name": "Kendall"
+    },
+    {
+      "id": 30,
+      "avatar": "../avatars/avatar_30.png",
+      "work_gif": "work/avatar_30_building.gif",
+      "work_apng": "work/avatar_30_building.png",
+      "idle_gif": "idle/avatar_30.gif",
+      "idle_apng": "idle/avatar_30.png",
+      "work_role": "构建",
+      "work_frames": [
+        "frames/avatar_30/work/00.png",
+        "frames/avatar_30/work/01.png",
+        "frames/avatar_30/work/02.png",
+        "frames/avatar_30/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_30/idle/00.png",
+        "frames/avatar_30/idle/01.png",
+        "frames/avatar_30/idle/02.png",
+        "frames/avatar_30/idle/03.png"
+      ],
+      "english_name": "Lane"
+    },
+    {
+      "id": 31,
+      "avatar": "../avatars/avatar_31.png",
+      "work_gif": "work/avatar_31_analysis.gif",
+      "work_apng": "work/avatar_31_analysis.png",
+      "idle_gif": "idle/avatar_31.gif",
+      "idle_apng": "idle/avatar_31.png",
+      "work_role": "分析",
+      "work_frames": [
+        "frames/avatar_31/work/00.png",
+        "frames/avatar_31/work/01.png",
+        "frames/avatar_31/work/02.png",
+        "frames/avatar_31/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_31/idle/00.png",
+        "frames/avatar_31/idle/01.png",
+        "frames/avatar_31/idle/02.png",
+        "frames/avatar_31/idle/03.png"
+      ],
+      "english_name": "Micah"
+    },
+    {
+      "id": 32,
+      "avatar": "../avatars/avatar_32.png",
+      "work_gif": "work/avatar_32_communication.gif",
+      "work_apng": "work/avatar_32_communication.png",
+      "idle_gif": "idle/avatar_32.gif",
+      "idle_apng": "idle/avatar_32.png",
+      "work_role": "协作",
+      "work_frames": [
+        "frames/avatar_32/work/00.png",
+        "frames/avatar_32/work/01.png",
+        "frames/avatar_32/work/02.png",
+        "frames/avatar_32/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_32/idle/00.png",
+        "frames/avatar_32/idle/01.png",
+        "frames/avatar_32/idle/02.png",
+        "frames/avatar_32/idle/03.png"
+      ],
+      "english_name": "Nico"
+    },
+    {
+      "id": 33,
+      "avatar": "../avatars/avatar_33.png",
+      "work_gif": "work/avatar_33_debugging.gif",
+      "work_apng": "work/avatar_33_debugging.png",
+      "idle_gif": "idle/avatar_33.gif",
+      "idle_apng": "idle/avatar_33.png",
+      "work_role": "调试",
+      "work_frames": [
+        "frames/avatar_33/work/00.png",
+        "frames/avatar_33/work/01.png",
+        "frames/avatar_33/work/02.png",
+        "frames/avatar_33/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_33/idle/00.png",
+        "frames/avatar_33/idle/01.png",
+        "frames/avatar_33/idle/02.png",
+        "frames/avatar_33/idle/03.png"
+      ],
+      "english_name": "Oakley"
+    },
+    {
+      "id": 34,
+      "avatar": "../avatars/avatar_34.png",
+      "work_gif": "work/avatar_34_coding.gif",
+      "work_apng": "work/avatar_34_coding.png",
+      "idle_gif": "idle/avatar_34.gif",
+      "idle_apng": "idle/avatar_34.png",
+      "work_role": "编码",
+      "work_frames": [
+        "frames/avatar_34/work/00.png",
+        "frames/avatar_34/work/01.png",
+        "frames/avatar_34/work/02.png",
+        "frames/avatar_34/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_34/idle/00.png",
+        "frames/avatar_34/idle/01.png",
+        "frames/avatar_34/idle/02.png",
+        "frames/avatar_34/idle/03.png"
+      ],
+      "english_name": "Peyton"
+    },
+    {
+      "id": 35,
+      "avatar": "../avatars/avatar_35.png",
+      "work_gif": "work/avatar_35_research.gif",
+      "work_apng": "work/avatar_35_research.png",
+      "idle_gif": "idle/avatar_35.gif",
+      "idle_apng": "idle/avatar_35.png",
+      "work_role": "检索",
+      "work_frames": [
+        "frames/avatar_35/work/00.png",
+        "frames/avatar_35/work/01.png",
+        "frames/avatar_35/work/02.png",
+        "frames/avatar_35/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_35/idle/00.png",
+        "frames/avatar_35/idle/01.png",
+        "frames/avatar_35/idle/02.png",
+        "frames/avatar_35/idle/03.png"
+      ],
+      "english_name": "Reese"
+    },
+    {
+      "id": 36,
+      "avatar": "../avatars/avatar_36.png",
+      "work_gif": "work/avatar_36_writing.gif",
+      "work_apng": "work/avatar_36_writing.png",
+      "idle_gif": "idle/avatar_36.gif",
+      "idle_apng": "idle/avatar_36.png",
+      "work_role": "写作",
+      "work_frames": [
+        "frames/avatar_36/work/00.png",
+        "frames/avatar_36/work/01.png",
+        "frames/avatar_36/work/02.png",
+        "frames/avatar_36/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_36/idle/00.png",
+        "frames/avatar_36/idle/01.png",
+        "frames/avatar_36/idle/02.png",
+        "frames/avatar_36/idle/03.png"
+      ],
+      "english_name": "Rowan"
+    },
+    {
+      "id": 37,
+      "avatar": "../avatars/avatar_37.png",
+      "work_gif": "work/avatar_37_design.gif",
+      "work_apng": "work/avatar_37_design.png",
+      "idle_gif": "idle/avatar_37.gif",
+      "idle_apng": "idle/avatar_37.png",
+      "work_role": "设计",
+      "work_frames": [
+        "frames/avatar_37/work/00.png",
+        "frames/avatar_37/work/01.png",
+        "frames/avatar_37/work/02.png",
+        "frames/avatar_37/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_37/idle/00.png",
+        "frames/avatar_37/idle/01.png",
+        "frames/avatar_37/idle/02.png",
+        "frames/avatar_37/idle/03.png"
+      ],
+      "english_name": "Sage"
+    },
+    {
+      "id": 38,
+      "avatar": "../avatars/avatar_38.png",
+      "work_gif": "work/avatar_38_testing.gif",
+      "work_apng": "work/avatar_38_testing.png",
+      "idle_gif": "idle/avatar_38.gif",
+      "idle_apng": "idle/avatar_38.png",
+      "work_role": "测试",
+      "work_frames": [
+        "frames/avatar_38/work/00.png",
+        "frames/avatar_38/work/01.png",
+        "frames/avatar_38/work/02.png",
+        "frames/avatar_38/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_38/idle/00.png",
+        "frames/avatar_38/idle/01.png",
+        "frames/avatar_38/idle/02.png",
+        "frames/avatar_38/idle/03.png"
+      ],
+      "english_name": "Skyler"
+    },
+    {
+      "id": 39,
+      "avatar": "../avatars/avatar_39.png",
+      "work_gif": "work/avatar_39_review.gif",
+      "work_apng": "work/avatar_39_review.png",
+      "idle_gif": "idle/avatar_39.gif",
+      "idle_apng": "idle/avatar_39.png",
+      "work_role": "审查",
+      "work_frames": [
+        "frames/avatar_39/work/00.png",
+        "frames/avatar_39/work/01.png",
+        "frames/avatar_39/work/02.png",
+        "frames/avatar_39/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_39/idle/00.png",
+        "frames/avatar_39/idle/01.png",
+        "frames/avatar_39/idle/02.png",
+        "frames/avatar_39/idle/03.png"
+      ],
+      "english_name": "Toby"
+    },
+    {
+      "id": 40,
+      "avatar": "../avatars/avatar_40.png",
+      "work_gif": "work/avatar_40_planning.gif",
+      "work_apng": "work/avatar_40_planning.png",
+      "idle_gif": "idle/avatar_40.gif",
+      "idle_apng": "idle/avatar_40.png",
+      "work_role": "规划",
+      "work_frames": [
+        "frames/avatar_40/work/00.png",
+        "frames/avatar_40/work/01.png",
+        "frames/avatar_40/work/02.png",
+        "frames/avatar_40/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_40/idle/00.png",
+        "frames/avatar_40/idle/01.png",
+        "frames/avatar_40/idle/02.png",
+        "frames/avatar_40/idle/03.png"
+      ],
+      "english_name": "Val"
+    },
+    {
+      "id": 41,
+      "avatar": "../avatars/avatar_41.png",
+      "work_gif": "work/avatar_41_building.gif",
+      "work_apng": "work/avatar_41_building.png",
+      "idle_gif": "idle/avatar_41.gif",
+      "idle_apng": "idle/avatar_41.png",
+      "work_role": "构建",
+      "work_frames": [
+        "frames/avatar_41/work/00.png",
+        "frames/avatar_41/work/01.png",
+        "frames/avatar_41/work/02.png",
+        "frames/avatar_41/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_41/idle/00.png",
+        "frames/avatar_41/idle/01.png",
+        "frames/avatar_41/idle/02.png",
+        "frames/avatar_41/idle/03.png"
+      ],
+      "english_name": "Wren"
+    },
+    {
+      "id": 42,
+      "avatar": "../avatars/avatar_42.png",
+      "work_gif": "work/avatar_42_analysis.gif",
+      "work_apng": "work/avatar_42_analysis.png",
+      "idle_gif": "idle/avatar_42.gif",
+      "idle_apng": "idle/avatar_42.png",
+      "work_role": "分析",
+      "work_frames": [
+        "frames/avatar_42/work/00.png",
+        "frames/avatar_42/work/01.png",
+        "frames/avatar_42/work/02.png",
+        "frames/avatar_42/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_42/idle/00.png",
+        "frames/avatar_42/idle/01.png",
+        "frames/avatar_42/idle/02.png",
+        "frames/avatar_42/idle/03.png"
+      ],
+      "english_name": "Xander"
+    },
+    {
+      "id": 43,
+      "avatar": "../avatars/avatar_43.png",
+      "work_gif": "work/avatar_43_communication.gif",
+      "work_apng": "work/avatar_43_communication.png",
+      "idle_gif": "idle/avatar_43.gif",
+      "idle_apng": "idle/avatar_43.png",
+      "work_role": "协作",
+      "work_frames": [
+        "frames/avatar_43/work/00.png",
+        "frames/avatar_43/work/01.png",
+        "frames/avatar_43/work/02.png",
+        "frames/avatar_43/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_43/idle/00.png",
+        "frames/avatar_43/idle/01.png",
+        "frames/avatar_43/idle/02.png",
+        "frames/avatar_43/idle/03.png"
+      ],
+      "english_name": "Yara"
+    },
+    {
+      "id": 44,
+      "avatar": "../avatars/avatar_44.png",
+      "work_gif": "work/avatar_44_debugging.gif",
+      "work_apng": "work/avatar_44_debugging.png",
+      "idle_gif": "idle/avatar_44.gif",
+      "idle_apng": "idle/avatar_44.png",
+      "work_role": "调试",
+      "work_frames": [
+        "frames/avatar_44/work/00.png",
+        "frames/avatar_44/work/01.png",
+        "frames/avatar_44/work/02.png",
+        "frames/avatar_44/work/03.png"
+      ],
+      "idle_frames": [
+        "frames/avatar_44/idle/00.png",
+        "frames/avatar_44/idle/01.png",
+        "frames/avatar_44/idle/02.png",
+        "frames/avatar_44/idle/03.png"
+      ],
+      "english_name": "Zoe"
+    }
+  ]
+}
