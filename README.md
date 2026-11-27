@@ -4,6 +4,31 @@
 
 Windows 桌面像素风 Codex 会话看板。可在 [Releases](../../releases/latest) 下载单文件 EXE；[功能说明逐项列出所有功能并为每项配运行截图](docs/功能说明.md)，安装及构建详见[部署说明](docs/部署与发布.md)。[宣传文案和隔离演示截图](release_materials/中文宣传文案.md)均使用合成消息，不含真实聊天。
 
+**[下载 Windows EXE](https://github.com/Steven595/codex-pixel-watchtower/releases/latest) · [查看全部 72 项功能与逐项截图](docs/功能说明.md)**
+
+## 界面预览
+
+以下精选四张真实运行截图用于快速预览。截图采用隔离演示数据，没有连接 Codex、发送消息或启动 VS Code；点击图片可查看原尺寸。全部 45 张截图及其功能映射见[完整功能截图目录](release_materials/screenshots/full-feature-catalog/功能截图索引.md)。
+
+| 会话首页 | 内嵌单聊 |
+|---|---|
+| [![会话首页：筛选、状态、提醒和 64px 像素头像](release_materials/screenshots/full-feature-catalog/01-home-overview.png)](release_materials/screenshots/full-feature-catalog/01-home-overview.png) | [![内嵌单聊：历史消息、草稿及字体缩放](release_materials/screenshots/full-feature-catalog/10-single-chat-view.png)](release_materials/screenshots/full-feature-catalog/10-single-chat-view.png) |
+
+| 项目组协作侧栏 | 模拟像素办公室 |
+|---|---|
+| [![项目组协作侧栏：成员头像、消息和任务状态](release_materials/screenshots/full-feature-catalog/18-project-sidebar.png)](release_materials/screenshots/full-feature-catalog/18-project-sidebar.png) | [![模拟像素办公室：工位、会议室和成员活动](release_materials/screenshots/full-feature-catalog/32-office-layout.png)](release_materials/screenshots/full-feature-catalog/32-office-layout.png) |
+
+### 功能一览
+
+- **会话首页：**按活跃时间或最新 N 条筛选，查看运行状态、执行计划和阻塞式提问提醒；支持固定、屏蔽和恢复会话。
+- **像素头像：**每个聊天稳定分配卡通头像，按忙碌／空闲状态显示动画；首页头像为 64×64，卡片保持默认尺寸。
+- **内嵌聊天：**查看消息记录、保存草稿、发送文本并回答支持的问题；聊天和项目组文字支持 `Ctrl+滚轮` 缩放。
+- **项目组协作：**在主窗口右侧侧栏选择成员、分工和汇总；显示成员头像，支持停止及收起侧栏。
+- **Token 用量：**展示本地日志统计的滚动 Token/s 和当日用量；数据受日志写入时序影响。
+- **模拟办公室：**浏览工位、会议室、天气和成员动画；办公室中的活动是视觉模拟，不代表 Agent 的真实行为。
+
+各功能的说明、对应截图和验证边界见[完整功能说明与截图索引](docs/功能说明.md)。
+
 一个 Minecraft 风格的 Windows 悬浮窗，用来同时看几条 Codex 聊天在做什么。普通使用者可下载 GitHub Release 中的 `CodexPixelWatchtower.exe`，无需单独安装 Python；也可用 Python 3.10+ 运行源码：安装时需包含 Tkinter，无需第三方包。双击 `启动哨塔.cmd` 启动源码版。
 
 ## 下载与部署
