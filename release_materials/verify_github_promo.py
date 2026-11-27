@@ -47,7 +47,7 @@ def main():
         list_items = readme.locator("li").all_text_contents()
         if any("**" in item for item in list_items):
             raise AssertionError("README feature labels expose raw Markdown emphasis")
-        homepage_title = article.locator("h1").first.inner_text()
+        homepage_title = readme.locator("h1").first.inner_text()
         if "Codex 像素哨塔" not in homepage_title:
             raise AssertionError(f"README title is not rendered in Chinese: {homepage_title!r}")
         report["homepage"] = {
