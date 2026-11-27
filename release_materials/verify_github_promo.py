@@ -31,12 +31,19 @@ def main():
                                       device_scale_factor=1)
         page = context.new_page()
         page.goto(REPO, wait_until="domcontentloaded", timeout=60_000)
-        readme = page.locator("article.markdown-body")
+        # GitHub may render repository README previews in an ARTICLE and
+        # file/release previews with different wrapper tags. The shared class
+        # is stable across all three surfaces.
+        readme = page.locator(".markdown-body").first
         readme.wait_for(state="visible", timeout=60_000)
         page.wait_for_function("""() => {
           const images = [...document.querySelectorAll('article.markdown-body img')];
           return images.length >= 5 && images.every(image => image.complete && image.naturalWidth > 0);
         }""", timeout=60_000)
+        gallery_images = readme.locator("table img")
+        gallery_alts = gallery_images.evaluate_all("els => els.map(image => image.alt)")
+        if len(gallery_alts) != 4 or any(not alt for alt in gallery_alts):
+            raise AssertionError(f"README should show four labeled preview images in a compact gallery: {gallery_alts!r}")
         links = readme.locator("a").evaluate_all(
             "els => els.map(a => ({text: a.innerText, href: a.href}))")
         feature_link = next((item for item in links
@@ -55,6 +62,7 @@ def main():
             "title": page.title(),
             "heading": homepage_title,
             "images": image_report(readme.locator("img")),
+            "gallery_images": gallery_alts,
             "feature_link": feature_url,
             "summary_items": len(list_items),
             "preview_screenshot": str((OUTPUT / "github-homepage.png").relative_to(OUTPUT.parents[1])),
@@ -62,7 +70,7 @@ def main():
         page.screenshot(path=str(OUTPUT / "github-homepage.png"), full_page=True)
 
         page.goto(feature_url, wait_until="domcontentloaded", timeout=60_000)
-        guide = page.locator("article.markdown-body")
+        guide = page.locator(".markdown-body").first
         guide.wait_for(state="visible", timeout=60_000)
         feature_rows = guide.locator("table tbody tr").count()
         guide_text = guide.inner_text()
@@ -77,10 +85,10 @@ def main():
         page.screenshot(path=str(OUTPUT / "github-feature-guide.png"), full_page=True)
 
         page.goto(RELEASE, wait_until="domcontentloaded", timeout=60_000)
-        release = page.locator("div.markdown-body")
+        release = page.locator(".markdown-body").first
         release.wait_for(state="visible", timeout=60_000)
         page.wait_for_function("""() => {
-          const images = [...document.querySelectorAll('div.markdown-body img')];
+          const images = [...document.querySelectorAll('.markdown-body img')];
           return images.length === 4 && images.every(image => image.complete && image.naturalWidth > 0);
         }""", timeout=60_000)
         release_title = release.locator("h1").first.inner_text()
@@ -101,7 +109,16 @@ def main():
         context.close()
         browser.close()
 
-    print(json.dumps(report, ensure_ascii=False, indent=2))
+    report_path = OUTPUT / "verification.json"
+    report_path.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(json.dumps({
+        "homepage_loaded_images": len(report["homepage"]["images"]),
+        "guide_feature_rows": report["feature_guide"]["feature_rows"],
+        "guide_screenshot_links": report["feature_guide"]["png_links"],
+        "release_loaded_images": len(report["release"]["images"]),
+        "verified_title": "Codex project pages render in Chinese",
+        "proof": str(report_path),
+    }, ensure_ascii=True, indent=2))
 
 
 if __name__ == "__main__":
