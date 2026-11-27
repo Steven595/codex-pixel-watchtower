@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
+from urllib.parse import urlparse
 
 from playwright.sync_api import sync_playwright
 
@@ -22,6 +23,21 @@ def image_report(locator):
     }))""")
 
 
+def open_markdown(page, url):
+    """Open a GitHub Markdown view, tolerating transient preview delays."""
+    last_error = None
+    for attempt in range(3):
+        page.goto(url, wait_until="domcontentloaded", timeout=60_000)
+        try:
+            body = page.locator(".markdown-body").first
+            body.wait_for(state="visible", timeout=20_000)
+            return body
+        except Exception as error:
+            last_error = error
+            page.wait_for_timeout(1500 * (attempt + 1))
+    raise AssertionError(f"GitHub Markdown preview did not render: {url}") from last_error
+
+
 def main():
     OUTPUT.mkdir(parents=True, exist_ok=True)
     report = {}
@@ -30,12 +46,10 @@ def main():
         context = browser.new_context(viewport={"width": 1440, "height": 1100},
                                       device_scale_factor=1)
         page = context.new_page()
-        page.goto(REPO, wait_until="domcontentloaded", timeout=60_000)
         # GitHub may render repository README previews in an ARTICLE and
         # file/release previews with different wrapper tags. The shared class
         # is stable across all three surfaces.
-        readme = page.locator(".markdown-body").first
-        readme.wait_for(state="visible", timeout=60_000)
+        readme = open_markdown(page, REPO)
         page.wait_for_function("""() => {
           const images = [...document.querySelectorAll('article.markdown-body img')];
           return images.length >= 5 && images.every(image => image.complete && image.naturalWidth > 0);
@@ -69,24 +83,50 @@ def main():
         }
         page.screenshot(path=str(OUTPUT / "github-homepage.png"), full_page=True)
 
-        page.goto(feature_url, wait_until="domcontentloaded", timeout=60_000)
-        guide = page.locator(".markdown-body").first
-        guide.wait_for(state="visible", timeout=60_000)
+        guide = open_markdown(page, feature_url)
         feature_rows = guide.locator("table tbody tr").count()
         guide_text = guide.inner_text()
         if feature_rows != 72 or "截图总数：45" not in guide_text:
             raise AssertionError(f"Feature guide mismatch: rows={feature_rows}")
+        row_screenshot_counts = guide.locator("table tbody tr").evaluate_all(
+            "rows => rows.map(row => row.querySelectorAll('a[href$=\".png\"]').length)")
+        if len(row_screenshot_counts) != feature_rows or any(count == 0 for count in row_screenshot_counts):
+            raise AssertionError("At least one listed feature has no linked runtime screenshot")
+        png_links = guide.locator('a[href$=".png"]').evaluate_all("els => els.map(a => a.href)")
+        unique_png_links = list(dict.fromkeys(png_links))
+        if len(unique_png_links) != 45:
+            raise AssertionError(f"Expected 45 unique screenshots, found {len(unique_png_links)}")
+
+        # Fetch the PNG bytes through GitHub's raw host. The rendered blob page
+        # is HTML; the raw endpoint lets this check verify that every linked
+        # screenshot exists and is actually a PNG without launching 45 tabs.
+        checked_pngs = []
+        for link in unique_png_links:
+            parsed = urlparse(link)
+            repo_path = parsed.path.split("/blob/", 1)[-1]
+            raw_url = f"https://raw.githubusercontent.com/Steven595/codex-pixel-watchtower/{repo_path}"
+            response = None
+            for attempt in range(3):
+                response = context.request.get(raw_url, timeout=60_000)
+                if response.status == 200:
+                    break
+                page.wait_for_timeout(1000 * (attempt + 1))
+            payload = response.body()
+            content_type = response.headers.get("content-type", "").lower()
+            if response.status != 200 or not content_type.startswith("image/png") or not payload.startswith(b"\x89PNG\r\n\x1a\n"):
+                raise AssertionError(f"Screenshot failed PNG check: {link} (HTTP {response.status}, {content_type})")
+            checked_pngs.append(link)
         report["feature_guide"] = {
             "url": page.url,
             "feature_rows": feature_rows,
             "screenshot_count_listed": 45,
             "png_links": guide.locator('a[href$=".png"]').count(),
+            "features_without_screenshots": sum(count == 0 for count in row_screenshot_counts),
+            "unique_png_files_verified": len(checked_pngs),
         }
         page.screenshot(path=str(OUTPUT / "github-feature-guide.png"), full_page=True)
 
-        page.goto(RELEASE, wait_until="domcontentloaded", timeout=60_000)
-        release = page.locator(".markdown-body").first
-        release.wait_for(state="visible", timeout=60_000)
+        release = open_markdown(page, RELEASE)
         page.wait_for_function("""() => {
           const images = [...document.querySelectorAll('.markdown-body img')];
           return images.length === 4 && images.every(image => image.complete && image.naturalWidth > 0);
@@ -115,6 +155,8 @@ def main():
         "homepage_loaded_images": len(report["homepage"]["images"]),
         "guide_feature_rows": report["feature_guide"]["feature_rows"],
         "guide_screenshot_links": report["feature_guide"]["png_links"],
+        "features_without_screenshots": report["feature_guide"]["features_without_screenshots"],
+        "unique_png_files_verified": report["feature_guide"]["unique_png_files_verified"],
         "release_loaded_images": len(report["release"]["images"]),
         "verified_title": "Codex project pages render in Chinese",
         "proof": str(report_path),
