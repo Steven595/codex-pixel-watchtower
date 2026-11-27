@@ -8,13 +8,21 @@
 
 下图均为实际 Tkinter 窗口截图，使用隔离的合成会话和演示消息，没有发送 Codex 消息。点击图片可查看原尺寸；完整 45 张截图按功能逐项列在上方截图索引中。
 
-| 会话首页 | 内嵌单聊 |
-|---|---|
-| [![会话首页：活动筛选、状态提醒与像素头像](https://raw.githubusercontent.com/Steven595/codex-pixel-watchtower/main/release_materials/screenshots/full-feature-catalog/01-home-overview.png)](https://raw.githubusercontent.com/Steven595/codex-pixel-watchtower/main/release_materials/screenshots/full-feature-catalog/01-home-overview.png) | [![内嵌单聊：消息记录和草稿](https://raw.githubusercontent.com/Steven595/codex-pixel-watchtower/main/release_materials/screenshots/full-feature-catalog/10-single-chat-view.png)](https://raw.githubusercontent.com/Steven595/codex-pixel-watchtower/main/release_materials/screenshots/full-feature-catalog/10-single-chat-view.png) |
+**会话首页：活动筛选、状态提醒与像素头像**
 
-| 项目组协作侧栏 | 模拟像素办公室 |
-|---|---|
-| [![项目组协作侧栏：成员头像与群聊界面](https://raw.githubusercontent.com/Steven595/codex-pixel-watchtower/main/release_materials/screenshots/full-feature-catalog/18-project-sidebar.png)](https://raw.githubusercontent.com/Steven595/codex-pixel-watchtower/main/release_materials/screenshots/full-feature-catalog/18-project-sidebar.png) | [![模拟像素办公室：工位与会议室](https://raw.githubusercontent.com/Steven595/codex-pixel-watchtower/main/release_materials/screenshots/full-feature-catalog/32-office-layout.png)](https://raw.githubusercontent.com/Steven595/codex-pixel-watchtower/main/release_materials/screenshots/full-feature-catalog/32-office-layout.png) |
+![会话首页：活动筛选、状态提醒与像素头像](https://raw.githubusercontent.com/Steven595/codex-pixel-watchtower/main/release_materials/screenshots/full-feature-catalog/01-home-overview.png)
+
+**内嵌单聊：消息记录和草稿**
+
+![内嵌单聊：消息记录和草稿](https://raw.githubusercontent.com/Steven595/codex-pixel-watchtower/main/release_materials/screenshots/full-feature-catalog/10-single-chat-view.png)
+
+**项目组协作侧栏：成员头像与群聊界面**
+
+![项目组协作侧栏：成员头像与群聊界面](https://raw.githubusercontent.com/Steven595/codex-pixel-watchtower/main/release_materials/screenshots/full-feature-catalog/18-project-sidebar.png)
+
+**模拟像素办公室：工位与会议室**
+
+![模拟像素办公室：工位与会议室](https://raw.githubusercontent.com/Steven595/codex-pixel-watchtower/main/release_materials/screenshots/full-feature-catalog/32-office-layout.png)
 
 ## 功能摘要
 

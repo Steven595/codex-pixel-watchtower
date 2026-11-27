@@ -10,13 +10,21 @@ Windows 桌面像素风 Codex 会话看板。可在 [Releases](../../releases/la
 
 以下精选四张真实运行截图用于快速预览。截图采用隔离演示数据，没有连接 Codex、发送消息或启动 VS Code；点击图片可查看原尺寸。全部 45 张截图及其功能映射见[完整功能截图目录](release_materials/screenshots/full-feature-catalog/功能截图索引.md)。
 
-| 会话首页 | 内嵌单聊 |
-|---|---|
-| [![会话首页：筛选、状态、提醒和 64px 像素头像](release_materials/screenshots/full-feature-catalog/01-home-overview.png)](release_materials/screenshots/full-feature-catalog/01-home-overview.png) | [![内嵌单聊：历史消息、草稿及字体缩放](release_materials/screenshots/full-feature-catalog/10-single-chat-view.png)](release_materials/screenshots/full-feature-catalog/10-single-chat-view.png) |
+**会话首页：筛选、状态、提醒和 64px 像素头像**
 
-| 项目组协作侧栏 | 模拟像素办公室 |
-|---|---|
-| [![项目组协作侧栏：成员头像、消息和任务状态](release_materials/screenshots/full-feature-catalog/18-project-sidebar.png)](release_materials/screenshots/full-feature-catalog/18-project-sidebar.png) | [![模拟像素办公室：工位、会议室和成员活动](release_materials/screenshots/full-feature-catalog/32-office-layout.png)](release_materials/screenshots/full-feature-catalog/32-office-layout.png) |
+![会话首页：筛选、状态、提醒和 64px 像素头像](release_materials/screenshots/full-feature-catalog/01-home-overview.png)
+
+**内嵌单聊：历史消息、草稿及字体缩放**
+
+![内嵌单聊：历史消息、草稿及字体缩放](release_materials/screenshots/full-feature-catalog/10-single-chat-view.png)
+
+**项目组协作侧栏：成员头像、消息和任务状态**
+
+![项目组协作侧栏：成员头像、消息和任务状态](release_materials/screenshots/full-feature-catalog/18-project-sidebar.png)
+
+**模拟像素办公室：工位、会议室和成员活动**
+
+![模拟像素办公室：工位、会议室和成员活动](release_materials/screenshots/full-feature-catalog/32-office-layout.png)
 
 ### 功能一览
 
