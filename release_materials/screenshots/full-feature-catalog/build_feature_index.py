@@ -1,0 +1,80 @@
+﻿from pathlib import Path
+import json
+
+root=Path(__file__).resolve().parent
+manifest_path=root/'screenshots.json'
+data=json.loads(manifest_path.read_text(encoding='utf-8'))
+shots={item['file']:item for item in data['screenshots']}
+
+# Curate the feature map against the actual files captured by this run.
+updates={
+ 'HOME-01':('02-home-recent-filter.png;02b-home-six-hours.png;02c-home-three-days.png;29-recent-three-hours.png','\u754c\u9762\u72b6\u6001\u7531\u5408\u6210\u65f6\u95f4\u6233\u9a71\u52a8'),
+ 'HOME-02':('03-home-latest-n.png;03b-home-limit-validation.png;28-latest-n-six.png','\u5305\u542b\u6700\u65b0N\u6761\u8f93\u5165\u4e0e\u8d8a\u754c\u5f52\u4e00\u5316'),
+ 'HOME-06':('04-home-pinned.png;04c-home-unpinned.png','\u9694\u79bb\u8bbe\u7f6e\u4e0b\u5b9e\u9645\u5207\u6362\u56fa\u5b9a\u72b6\u6001'),
+ 'HOME-10':('04-home-pinned.png;05-blocked-list.png;09-rename-chat-dialog.png;16-project-member-selection.png','\u53f3\u952e\u83dc\u5355\u5f39\u5c42\u672a\u5355\u72ec\u622a\u56fe\uff1b\u83dc\u5355\u5404\u9879\u7ed3\u679c\u6709\u5b9e\u62cd'),
+ 'GROUP-05':('18-project-sidebar.png;19b-project-list.png;19c-project-switch.png;31-project-reopen.png','\u9694\u79bb\u9879\u76ee\u7ec4\u4fdd\u5b58\u4e0e\u5207\u6362'),
+ 'GROUP-03':('17-project-create-selected.png;35-project-create-success.png','\u771f\u6b63\u89e6\u53d1\u7ec4\u5efa\u7acbUI\u56de\u8c03\uff0c\u4ec5\u5199\u5165\u4e34\u65f6GroupStore'),
+ 'GROUP-13':('22-project-delete-confirm.png;30-project-deleted-demo.png','\u5b9e\u9645\u7cfb\u7edf\u786e\u8ba4\u7a97\u9009\u62e9\u5426\uff1b\u9694\u79bb\u6f14\u793a\u7ec4\u53e6\u884c\u6f14\u793a\u6e05\u7a7a'),
+ 'OFFICE-06':('33-office-weather-paused.png','\u901a\u8fc7\u771f\u5b9eOfficeView\u6682\u505c\u56de\u8c03'),
+}
+for row in data['feature_map']:
+    if row['id'] in updates:
+        row['screenshots'],row['verification']=updates[row['id']]
+        row['screenshots']=row['screenshots'].split(';')
+
+extras=[
+ ('HOME-01a','\u6700\u8fd16\u5c0f\u65f6\u7b5b\u9009','02b-home-six-hours.png','\u72b6\u6001\u7531\u5408\u6210\u65f6\u95f4\u6233\u9a71\u52a8'),
+ ('HOME-01b','\u8fd13\u5929\u7b5b\u9009','02c-home-three-days.png','\u72b6\u6001\u7531\u5408\u6210\u65f6\u95f4\u6233\u9a71\u52a8'),
+ ('HOME-02a','\u6700\u65b0N\u6761\u6570\u91cf\u8f93\u5165\u6821\u9a8c','03b-home-limit-validation.png','0\u503c\u8f93\u5165\u7531\u771f\u5b9e\u6821\u9a8c\u56de\u8c03\u5f52\u4e00\u5230\u6700\u5c0f\u503c'),
+ ('HOME-06a','\u53d6\u6d88\u9996\u9875\u56fa\u5b9a','04c-home-unpinned.png','\u9694\u79bb\u8bbe\u7f6e\u4e0b\u5b9e\u9645\u5207\u6362'),
+ ('GROUP-05a','\u591a\u9879\u76ee\u7ec4\u5217\u8868\u4e0e\u5207\u6362','19b-project-list.png;19c-project-switch.png','\u4e24\u4e2a\u9694\u79bb\u6f14\u793a\u7ec4\u95f4\u5b9e\u9645\u5207\u6362'),
+ ('APP-05','\u4ece\u5df2\u6253\u5305EXE\u542f\u52a8','05-exe-smoke.png','\u4ece\u5386\u53f2\u4ea4\u4ed8\u4e2d\u7684PyInstaller\u70df\u6d4b\u622a\u56fe\u590d\u7528\uff1b\u7a7aCodex\u6f14\u793a\u5b58\u50a8'),
+ ('APP-06','\u6709\u534f\u4f5c\u4efb\u52a1\u65f6\u9000\u51fa\u4fdd\u62a4\u786e\u8ba4','24b-app-close-warning.png','\u901a\u8fc7\u7cfb\u7edf\u786e\u8ba4\u7a97\u9009\u5426\uff1b\u6f14\u793a\u7a0b\u5e8f\u672a\u9000\u51fa'),
+ ('APP-07','\u952e\u76d8\u5feb\u6377\u952e\u63d0\u793a\u548c\u5bfc\u822a','01-home-overview.png;10-single-chat-view.png','\u5feb\u6377\u952e\u6807\u6ce8\u53ef\u89c1\uff1b\u6ca1\u6709\u8c03\u7528\u5916\u90e8\u94fe\u63a5'),
+ ('HOME-12','\u5217\u8868\u6eda\u52a8\u548c\u952e\u76d8\u4e0a\u4e0b\u79fb\u52a8','01-home-overview.png;25-window-resize.png','\u5217\u8868\u4e0e\u6eda\u52a8\u6761\u53ef\u89c1\uff1b\u6eda\u52a8\u884c\u4e3a\u6709\u81ea\u52a8\u5316\u8986\u76d6'),
+ ('HOME-13','\u5f52\u6863\u548c\u5b50Agent\u4e0d\u5360\u9996\u9875\u5217\u8868','01-home-overview.png','\u7531\u672c\u5730Store\u8fc7\u6ee4\u89c4\u5219\u786e\u4fdd\uff1b\u5408\u6210\u622a\u56fe\u4e0d\u5305\u542b\u8fd9\u7c7b\u771f\u5b9e\u4f1a\u8bdd'),
+ ('CHAT-12','\u590d\u5236\u8349\u7a3f','10-single-chat-view.png','\u6587\u5b57\u8349\u7a3f\u548c\u590d\u5236\u6309\u94ae\u53ef\u89c1\uff1b\u6ca1\u6709\u8bbf\u95ee\u526a\u8d34\u677f'),
+ ('CHAT-13','\u6d41\u5f0f\u56de\u590d\u663e\u793a\u533a\u548c\u672c\u8f6e\u5b8c\u6210\u72b6\u6001','13-single-chat-busy-stop.png','\u6f14\u793a\u8fd0\u884c\u72b6\u6001\uff1b\u672a\u53d1\u51fa\u6a21\u578b\u6d41\u5f0f\u8bf7\u6c42'),
+ ('CHAT-14','\u8df3\u8f6cVS Code\u6307\u5b9a\u4f1a\u8bdd','10-single-chat-view.png','\u5916\u90e8\u542f\u52a8\u6309\u94ae\u53ef\u89c1\uff1b\u4e3a\u4fdd\u6301\u9694\u79bb\u6ca1\u6709\u6267\u884c\u8df3\u8f6c'),
+ ('GROUP-17','\u641c\u7d22\u7ec4\u5458\u540d\u79f0/\u76ee\u5f55/ID','16-project-member-selection.png','\u5408\u6210\u4f1a\u8bdd\u5217\u8868\u548c\u9009\u4e2d\u7ed3\u679c'),
+ ('GROUP-18','\u81f3\u5c11\u4e24\u4eba\u4e0e\u534f\u8c03\u8005\u9009\u62e9','16-project-member-selection.png','\u591a\u9009\u4e09\u4e2a\u6f14\u793a\u6210\u5458\u5e76\u5c55\u793a\u534f\u8c03\u8005'),
+ ('GROUP-19','\u9879\u76ee\u5de5\u4f5c\u76ee\u5f55\u548c\u6d4f\u89c8\u5165\u53e3','17-project-create-selected.png','\u4f7f\u7528C:\\DEMO\\PROJECT\u6f14\u793a\u5b57\u6bb5\uff1b\u6587\u4ef6\u9009\u62e9\u5668\u672a\u8bbf\u95ee\u771f\u5b9e\u76ee\u5f55'),
+ ('GROUP-20','\u6536\u8d77\u540e\u4fdd\u5b58\u8349\u7a3f\u5e76\u91cd\u5f00\u6062\u590d','18-project-sidebar.png;23-sidebar-collapsed.png;31-project-reopen.png','\u8349\u7a3f\u5b58\u5728\u9694\u79bbGroupStore\uff1b\u91cd\u5f00\u540e\u6062\u590d'),
+ ('OFFICE-08','\u4f11\u606f\u533a\u3001\u8336\u6c34\u533a\u6f2b\u6e38\u4e0e\u4f11\u606f\u4f4d','32-office-layout.png;36-office-project-meeting.png','\u4eba\u7269\u72b6\u6001\u4e3a\u7a0b\u5e8f\u6a21\u62df\uff0c\u4f4d\u7f6e\u9501\u5b9a\u903b\u8f91\u901a\u8fc7test_office\u9a8c\u8bc1'),
+]
+ids={r['id'] for r in data['feature_map']}
+for fid,name,files,verification in extras:
+    if fid not in ids:
+        data['feature_map'].append({'id':fid,'feature':name,'screenshots':files.split(';'),'verification':verification})
+
+for item in data['screenshots']:
+    item['features']=[r['id'] for r in data['feature_map'] if item['file'] in r['screenshots']]
+missing=[(r['id'],file) for r in data['feature_map'] for file in r['screenshots'] if file not in shots]
+if missing:raise SystemExit(f'Missing screenshot references: {missing}')
+manifest_path.write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding='utf-8')
+
+sections={
+ 'APP':'\u7a97\u53e3\u4e0e\u684c\u9762\u64cd\u4f5c','HOME':'\u9996\u9875\u4e0e\u4f1a\u8bdd\u7ba1\u7406',
+ 'CHAT':'\u5355\u804a\u3001\u6d88\u606f\u4e0e\u95ee\u9898','GROUP':'\u4e34\u65f6\u9879\u76ee\u7ec4\u4e0e\u534f\u4f5c',
+ 'AVATAR':'\u5934\u50cf\u4e0e\u52a8\u753b','OFFICE':'\u6a21\u62df\u529e\u516c\u5ba4','PRIV':'\u6570\u636e\u4e0e\u72b6\u6001\u8fb9\u754c','PLATFORM':'\u8fd0\u884c\u548c\u96c6\u6210'}
+lines=['# \u529f\u80fd\u4e0e\u771f\u5b9e\u8fd0\u884c\u622a\u56fe\u7d22\u5f15','',
+'\u672c\u76ee\u5f55\u4e3a\u4e00\u529f\u80fd\u4e00\u6761\u7684\u5bf9\u7167\u6e05\u5355\u3002\u8868\u4e2d\u622a\u56fe\u5747\u4e3a\u5b9e\u9645Tkinter\u8fd0\u884c\u7a97\u53e3\uff0c\u901a\u8fc7\u7a97\u53e3\u53e5\u67c4\u6355\u83b7\uff1b\u4e1a\u52a1\u72b6\u6001\u6765\u81ea\u9694\u79bb\u7684\u5408\u6210\u4f1a\u8bdd\u548c\u6d88\u606f\u3002',
+'\u811a\u672c\uff1a[`capture_catalog.py`](capture_catalog.py)\uff1b\u673a\u8bfb\u6e05\u5355\uff1a[`screenshots.json`](screenshots.json)\u3002',
+'\u91cd\u751f\u622a\u56fe\uff1a`python capture_catalog.py`\uff1b\u66f4\u65b0\u529f\u80fd\u6620\u5c04\uff1a`python build_feature_index.py`\u3002',
+'\u622a\u56fe\u603b\u6570\uff1a'+str(len(data['screenshots']))+'\uff1b\u529f\u80fd\u5bf9\u7167\u9879\uff1a'+str(len(data['feature_map']))+'\u3002','']
+for prefix,title in sections.items():
+    rows=[r for r in data['feature_map'] if r['id'].startswith(prefix+'-')]
+    lines.extend(['## '+title,'','| ID | \u529f\u80fd | \u8fd0\u884c\u622a\u56fe | \u9a8c\u8bc1\u8bf4\u660e |','|---|---|---|---|'])
+    for r in rows:
+        links='<br>'.join(f'[`{f}`](<{f}>)' for f in r['screenshots'])
+        lines.append(f"| {r['id']} | {r['feature']} | {links} | {r['verification']} |")
+    lines.append('')
+lines.extend(['## \u9694\u79bb\u4e0e\u9a8c\u8bc1\u8fb9\u754c','',
+'\u622a\u56fe\u4f7f\u7528\u9694\u79bb\u4e34\u65f6Codex\u76ee\u5f55\u3001\u4e34\u65f6\u8bbe\u7f6e\u548c\u865a\u6784\u7684\u4f1a\u8bdd\u3001\u9879\u76ee\u7ec4\u3001\u6d88\u606f\u548c\u72b6\u6001\u3002\u622a\u56fe\u811a\u672c\u6ca1\u6709\u8fde\u63a5Codex App Server\u3001\u6ca1\u6709\u4f7f\u7528VS Code\u901a\u4fe1\u6865\u3001\u6ca1\u6709\u5f00\u542fVS Code\u3001\u6ca1\u6709\u53d1\u51fa\u6a21\u578b\u8bf7\u6c42\u3002',
+'\u8fd9\u662f\u529f\u80fd\u7684UI\u622a\u56fe\u76ee\u5f55\uff0c\u4e0d\u4ee3\u66ff\u771f\u5b9eCodex\u53d1\u9001\u94fe\u8def\u6216\u5b98\u65b9VS Code\u6269\u5c55\u66f4\u65b0\u540e\u7684\u517c\u5bb9\u6d4b\u8bd5\u3002',
+'\u65b0\u5efa\u804a\u5929\u9996\u6761\u6d88\u606f\u63d0\u4ea4\u3001\u5355\u804a\u53d1\u9001\u3001\u6a21\u578b\u95ee\u9898\u7b54\u6848\u63d0\u4ea4\u3001\u7fa4\u4efb\u52a1\u771f\u5b9e\u6267\u884c\u548cVS Code\u5916\u90e8\u542f\u52a8\u90fd\u662f\u5916\u90e8\u526f\u4f5c\u7528\uff0c\u672c\u6b21\u53ea\u6355\u83b7\u8868\u5355\u6216\u5408\u6210\u72b6\u6001\uff0c\u672a\u6267\u884c\u8fd9\u4e9b\u64cd\u4f5c\u3002',
+'\u53f3\u952e\u83dc\u5355\u662fWindows\u539f\u751f\u5f39\u51fa\u83dc\u5355\uff0c\u672a\u80fd\u7528\u7a97\u53e3\u53e5\u67c4\u76f4\u63a5\u5355\u72ec\u622a\u53d6\uff1b\u83dc\u5355\u5185\u56fa\u5b9a\u3001\u5c4f\u853d\u3001\u6539\u540d\u3001\u5efa\u7ec4\u7b49\u76ee\u7684\u754c\u9762\u548c\u7ed3\u679c\u5747\u6709\u622a\u56fe\u5bf9\u7167\u3002',
+'\u6a21\u62df\u529e\u516c\u5ba4\u7684\u4f11\u606f\u3001\u884c\u8d70\u548c\u53c2\u4f1a\u72b6\u6001\u662f\u7a0b\u5e8f\u5185\u7684\u89c6\u89c9\u6a21\u62df\uff0c\u4e0d\u662f\u771f\u5b9eAgent\u4eba\u5458\u884c\u4e3a\u63a2\u6d4b\u3002',
+'05-exe-smoke.png\u6765\u81ea\u5148\u524d\u5df2\u5b8c\u6210\u7684PyInstaller\u9694\u79bb\u7a7a\u6570\u636e\u76ee\u5f55\u70df\u6d4b\u622a\u56fe\uff1b\u5176\u4ed6\u754c\u9762\u622a\u56fe\u4e3a\u5f53\u524dPython\u7248\u672c\u8fd0\u884c\u622a\u56fe\u3002'])
+(root/'功能截图索引.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
+print(f'features={len(data["feature_map"])} screenshots={len(data["screenshots"])} missing={len(missing)}')

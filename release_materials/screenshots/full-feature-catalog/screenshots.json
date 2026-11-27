@@ -1,0 +1,1132 @@
+{
+  "source": "Real Tkinter runtime; all sessions, messages, project groups and states are synthetic.",
+  "isolated_codex_home": true,
+  "temporary_settings": true,
+  "external_services_called": false,
+  "codex_messages_sent": false,
+  "vscode_opened": false,
+  "screenshots": [
+    {
+      "file": "01-home-overview.png",
+      "caption": "首页：合成会话列表、运行态、待审批、头像动画及基本操作",
+      "width": 620,
+      "height": 790,
+      "bytes": 55880,
+      "features": [
+        "APP-01",
+        "HOME-03",
+        "HOME-04",
+        "AVATAR-01",
+        "AVATAR-02",
+        "PRIV-01",
+        "PRIV-02",
+        "APP-07",
+        "HOME-12",
+        "HOME-13"
+      ]
+    },
+    {
+      "file": "02-home-recent-filter.png",
+      "caption": "首页筛选：最近1小时活动会话",
+      "width": 620,
+      "height": 790,
+      "bytes": 55925,
+      "features": [
+        "HOME-01"
+      ]
+    },
+    {
+      "file": "02b-home-six-hours.png",
+      "caption": "首页筛选：最近6小时",
+      "width": 620,
+      "height": 790,
+      "bytes": 55944,
+      "features": [
+        "HOME-01",
+        "HOME-01a"
+      ]
+    },
+    {
+      "file": "02c-home-three-days.png",
+      "caption": "首页筛选：最近3天",
+      "width": 620,
+      "height": 790,
+      "bytes": 55859,
+      "features": [
+        "HOME-01",
+        "HOME-01b"
+      ]
+    },
+    {
+      "file": "03-home-latest-n.png",
+      "caption": "首页筛选：最新N条和上限设置",
+      "width": 620,
+      "height": 790,
+      "bytes": 55370,
+      "features": [
+        "HOME-02"
+      ]
+    },
+    {
+      "file": "03b-home-limit-validation.png",
+      "caption": "最新N条数量输入边界校验",
+      "width": 620,
+      "height": 790,
+      "bytes": 29182,
+      "features": [
+        "HOME-02",
+        "HOME-02a"
+      ]
+    },
+    {
+      "file": "04-home-pinned.png",
+      "caption": "首页固定会话：固定项置顶并保持可见",
+      "width": 620,
+      "height": 790,
+      "bytes": 56030,
+      "features": [
+        "HOME-06",
+        "HOME-10"
+      ]
+    },
+    {
+      "file": "04c-home-unpinned.png",
+      "caption": "首页取消固定：恢复按最近活动排序",
+      "width": 620,
+      "height": 790,
+      "bytes": 55748,
+      "features": [
+        "HOME-06",
+        "HOME-06a"
+      ]
+    },
+    {
+      "file": "05-blocked-list.png",
+      "caption": "屏蔽名单：恢复会话入口",
+      "width": 620,
+      "height": 790,
+      "bytes": 29918,
+      "features": [
+        "HOME-07",
+        "HOME-09",
+        "HOME-10"
+      ]
+    },
+    {
+      "file": "06-home-restored.png",
+      "caption": "恢复会话后回到首页列表",
+      "width": 620,
+      "height": 790,
+      "bytes": 55637,
+      "features": [
+        "HOME-08"
+      ]
+    },
+    {
+      "file": "07-blocking-question-alert.png",
+      "caption": "阻塞式问题：标题旁等待回答提示",
+      "width": 620,
+      "height": 790,
+      "bytes": 55637,
+      "features": [
+        "HOME-05"
+      ]
+    },
+    {
+      "file": "08-new-chat-dialog.png",
+      "caption": "新建聊天：名称、工作目录、首条消息表单；未提交",
+      "width": 420,
+      "height": 415,
+      "bytes": 13560,
+      "features": [
+        "CHAT-01",
+        "CHAT-02",
+        "CHAT-03"
+      ]
+    },
+    {
+      "file": "09-rename-chat-dialog.png",
+      "caption": "修改聊天名称表单；未保存至真实Codex数据",
+      "width": 420,
+      "height": 192,
+      "bytes": 6124,
+      "features": [
+        "HOME-10",
+        "CHAT-04"
+      ]
+    },
+    {
+      "file": "10-single-chat-view.png",
+      "caption": "内嵌单聊：历史文字、VS Code入口、草稿和放大字体",
+      "width": 920,
+      "height": 810,
+      "bytes": 33808,
+      "features": [
+        "CHAT-05",
+        "CHAT-06",
+        "CHAT-07",
+        "CHAT-08",
+        "APP-07",
+        "CHAT-12",
+        "CHAT-14"
+      ]
+    },
+    {
+      "file": "11-chat-font-min.png",
+      "caption": "聊天字体缩放：最小字号8",
+      "width": 920,
+      "height": 810,
+      "bytes": 30053,
+      "features": [
+        "CHAT-11"
+      ]
+    },
+    {
+      "file": "12-chat-font-max.png",
+      "caption": "聊天字体缩放：最大字号28",
+      "width": 920,
+      "height": 810,
+      "bytes": 51810,
+      "features": [
+        "CHAT-11"
+      ]
+    },
+    {
+      "file": "13-single-chat-busy-stop.png",
+      "caption": "单聊运行态：停止按钮和运行提示；未触发真实停止",
+      "width": 920,
+      "height": 810,
+      "bytes": 33711,
+      "features": [
+        "CHAT-09",
+        "PRIV-02",
+        "CHAT-13"
+      ]
+    },
+    {
+      "file": "14-answer-question-dialog.png",
+      "caption": "回答Codex问题：选项/文本字段与提交控件；没有提交",
+      "width": 405,
+      "height": 370,
+      "bytes": 5924,
+      "features": [
+        "CHAT-10"
+      ]
+    },
+    {
+      "file": "15-token-usage.png",
+      "caption": "Token用量：全局汇总、单会话采样速率与当日用量",
+      "width": 920,
+      "height": 810,
+      "bytes": 60890,
+      "features": [
+        "HOME-11"
+      ]
+    },
+    {
+      "file": "16-project-member-selection.png",
+      "caption": "项目组成员选择：搜索、Ctrl/Shift多选及协调者选择",
+      "width": 650,
+      "height": 510,
+      "bytes": 36656,
+      "features": [
+        "HOME-10",
+        "GROUP-01",
+        "GROUP-02",
+        "GROUP-17",
+        "GROUP-18"
+      ]
+    },
+    {
+      "file": "17-project-create-selected.png",
+      "caption": "项目组建立表单：已选成员、协调者和中性演示目录",
+      "width": 620,
+      "height": 330,
+      "bytes": 10947,
+      "features": [
+        "GROUP-03",
+        "GROUP-04",
+        "GROUP-19"
+      ]
+    },
+    {
+      "file": "35-project-create-success.png",
+      "caption": "项目组表单提交后的新建侧栏；组存储仅用隔离临时目录",
+      "width": 951,
+      "height": 810,
+      "bytes": 82716,
+      "features": [
+        "GROUP-03"
+      ]
+    },
+    {
+      "file": "18-project-sidebar.png",
+      "caption": "群聊侧栏：成员头像/忙闲、角色消息头像、转交记录和任务编辑区",
+      "width": 1390,
+      "height": 910,
+      "bytes": 124131,
+      "features": [
+        "GROUP-05",
+        "GROUP-06",
+        "GROUP-07",
+        "GROUP-08",
+        "GROUP-09",
+        "GROUP-10",
+        "GROUP-15",
+        "AVATAR-01",
+        "GROUP-20"
+      ]
+    },
+    {
+      "file": "19-project-rename-result.png",
+      "caption": "项目组改名后：新组名在侧栏、会话和房间列表同步显示",
+      "width": 1390,
+      "height": 910,
+      "bytes": 124849,
+      "features": [
+        "GROUP-11"
+      ]
+    },
+    {
+      "file": "19b-project-list.png",
+      "caption": "多个临时项目组的侧栏列表",
+      "width": 1390,
+      "height": 910,
+      "bytes": 126100,
+      "features": [
+        "GROUP-05",
+        "GROUP-05a"
+      ]
+    },
+    {
+      "file": "19c-project-switch.png",
+      "caption": "切换到另一个项目组会话",
+      "width": 1390,
+      "height": 910,
+      "bytes": 102737,
+      "features": [
+        "GROUP-05",
+        "GROUP-05a"
+      ]
+    },
+    {
+      "file": "20-project-active-status.png",
+      "caption": "项目组任务运行态：组名、成员忙闲、停止协作入口（合成状态）",
+      "width": 1390,
+      "height": 910,
+      "bytes": 125733,
+      "features": [
+        "GROUP-06",
+        "GROUP-12",
+        "GROUP-15",
+        "GROUP-16",
+        "AVATAR-02"
+      ]
+    },
+    {
+      "file": "21-project-stop-requested.png",
+      "caption": "停止协作：停止后续派发提示（仅设置本地演示事件）",
+      "width": 1390,
+      "height": 910,
+      "bytes": 125983,
+      "features": [
+        "GROUP-12"
+      ]
+    },
+    {
+      "file": "24b-app-close-warning.png",
+      "caption": "关闭程序时的协作确认对话框；演示选否以保持窗口。",
+      "width": 683,
+      "height": 204,
+      "bytes": 10035,
+      "features": [
+        "APP-06"
+      ]
+    },
+    {
+      "file": "22-project-delete-confirm.png",
+      "caption": "真实解散项目组确认对话框；脚本选择否，未删除演示组。",
+      "width": 568,
+      "height": 204,
+      "bytes": 9159,
+      "features": [
+        "GROUP-13"
+      ]
+    },
+    {
+      "file": "23-sidebar-collapsed.png",
+      "caption": "收起群聊侧栏：回到首页，演示任务不触发发送",
+      "width": 823,
+      "height": 910,
+      "bytes": 68098,
+      "features": [
+        "GROUP-14",
+        "GROUP-20"
+      ]
+    },
+    {
+      "file": "24-window-pinned.png",
+      "caption": "窗口置顶切换后的置顶按钮状态",
+      "width": 823,
+      "height": 910,
+      "bytes": 68062,
+      "features": [
+        "APP-02"
+      ]
+    },
+    {
+      "file": "25-window-resize.png",
+      "caption": "窗口尺寸调整后的自适应首页",
+      "width": 760,
+      "height": 880,
+      "bytes": 64669,
+      "features": [
+        "APP-03",
+        "HOME-12"
+      ]
+    },
+    {
+      "file": "26-window-collapsed.png",
+      "caption": "折叠悬浮窗：紧凑标题栏",
+      "width": 760,
+      "height": 92,
+      "bytes": 8401,
+      "features": [
+        "APP-04"
+      ]
+    },
+    {
+      "file": "27-window-restored.png",
+      "caption": "展开窗口：恢复主界面",
+      "width": 760,
+      "height": 880,
+      "bytes": 64702,
+      "features": [
+        "APP-04"
+      ]
+    },
+    {
+      "file": "28-latest-n-six.png",
+      "caption": "最新N条：上限6条状态",
+      "width": 760,
+      "height": 880,
+      "bytes": 64409,
+      "features": [
+        "HOME-02"
+      ]
+    },
+    {
+      "file": "29-recent-three-hours.png",
+      "caption": "最近3小时筛选",
+      "width": 760,
+      "height": 880,
+      "bytes": 64785,
+      "features": [
+        "HOME-01"
+      ]
+    },
+    {
+      "file": "30-project-deleted-demo.png",
+      "caption": "真实解散回调移除隔离组；另一个演示组保留",
+      "width": 1487,
+      "height": 880,
+      "bytes": 98472,
+      "features": [
+        "GROUP-13"
+      ]
+    },
+    {
+      "file": "31-project-reopen.png",
+      "caption": "重开侧栏恢复剩余项目组及草稿",
+      "width": 1487,
+      "height": 880,
+      "bytes": 98493,
+      "features": [
+        "GROUP-05",
+        "GROUP-14",
+        "GROUP-20"
+      ]
+    },
+    {
+      "file": "32-office-layout.png",
+      "caption": "模拟办公室：44工位、四间会议室、三处休息区",
+      "width": 1380,
+      "height": 980,
+      "bytes": 132345,
+      "features": [
+        "OFFICE-01",
+        "OFFICE-02",
+        "OFFICE-03",
+        "OFFICE-04",
+        "OFFICE-07",
+        "OFFICE-08"
+      ]
+    },
+    {
+      "file": "33-office-weather-paused.png",
+      "caption": "办公室天气选择、昼夜窗景、数码时钟与漫游暂停",
+      "width": 1380,
+      "height": 980,
+      "bytes": 132701,
+      "features": [
+        "OFFICE-05",
+        "OFFICE-06"
+      ]
+    },
+    {
+      "file": "36-office-project-meeting.png",
+      "caption": "项目组任务运行时成员进入会议室；五人参会显示四座加站立位（合成状态）",
+      "width": 1380,
+      "height": 980,
+      "bytes": 133106,
+      "features": [
+        "OFFICE-02",
+        "OFFICE-07",
+        "OFFICE-08"
+      ]
+    },
+    {
+      "file": "37-office-member-detail.png",
+      "caption": "点击工位查看成员聊天名称、状态和项目组",
+      "width": 1380,
+      "height": 980,
+      "bytes": 131675,
+      "features": [
+        "OFFICE-04"
+      ]
+    },
+    {
+      "file": "38-office-night-snow.png",
+      "caption": "办公室夜景与雪天气外观（本地时间视觉演示）",
+      "width": 1380,
+      "height": 980,
+      "bytes": 131745,
+      "features": [
+        "OFFICE-05"
+      ]
+    },
+    {
+      "file": "05-exe-smoke.png",
+      "caption": "已打包PyInstaller EXE启动烟测界面；隔离空Codex存储",
+      "width": 420,
+      "height": 550,
+      "bytes": 25033,
+      "source": "release_materials/screenshots.json",
+      "features": [
+        "PLATFORM-01",
+        "APP-05"
+      ]
+    }
+  ],
+  "feature_map": [
+    {
+      "id": "APP-01",
+      "feature": "启动后首页",
+      "screenshots": [
+        "01-home-overview.png"
+      ],
+      "verification": "真实Tk界面，隔离数据"
+    },
+    {
+      "id": "APP-02",
+      "feature": "置顶开关",
+      "screenshots": [
+        "24-window-pinned.png"
+      ],
+      "verification": "通过本机窗口属性切换"
+    },
+    {
+      "id": "APP-03",
+      "feature": "移动与拉伸主窗",
+      "screenshots": [
+        "25-window-resize.png"
+      ],
+      "verification": "程序式改变窗口尺寸；拖拽手势本身未演示"
+    },
+    {
+      "id": "APP-04",
+      "feature": "折叠/展开主窗",
+      "screenshots": [
+        "26-window-collapsed.png",
+        "27-window-restored.png"
+      ],
+      "verification": "真实按钮回调"
+    },
+    {
+      "id": "HOME-01",
+      "feature": "最近1/3/6小时和近3天筛选",
+      "screenshots": [
+        "02-home-recent-filter.png",
+        "02b-home-six-hours.png",
+        "02c-home-three-days.png",
+        "29-recent-three-hours.png"
+      ],
+      "verification": "界面状态由合成时间戳驱动"
+    },
+    {
+      "id": "HOME-02",
+      "feature": "最新N条与上限",
+      "screenshots": [
+        "03-home-latest-n.png",
+        "03b-home-limit-validation.png",
+        "28-latest-n-six.png"
+      ],
+      "verification": "包含最新N条输入与越界归一化"
+    },
+    {
+      "id": "HOME-03",
+      "feature": "按活动排列会话卡片与状态色",
+      "screenshots": [
+        "01-home-overview.png"
+      ],
+      "verification": "合成多状态卡片"
+    },
+    {
+      "id": "HOME-04",
+      "feature": "执行计划步骤摘要",
+      "screenshots": [
+        "01-home-overview.png"
+      ],
+      "verification": "合成计划字段"
+    },
+    {
+      "id": "HOME-05",
+      "feature": "阻塞问题提醒徽章",
+      "screenshots": [
+        "07-blocking-question-alert.png"
+      ],
+      "verification": "注入合成阻塞状态"
+    },
+    {
+      "id": "HOME-06",
+      "feature": "卡片固定/取消固定",
+      "screenshots": [
+        "04-home-pinned.png",
+        "04c-home-unpinned.png"
+      ],
+      "verification": "隔离设置下实际切换固定状态"
+    },
+    {
+      "id": "HOME-07",
+      "feature": "屏蔽会话",
+      "screenshots": [
+        "05-blocked-list.png"
+      ],
+      "verification": "本机演示设置"
+    },
+    {
+      "id": "HOME-08",
+      "feature": "恢复屏蔽会话",
+      "screenshots": [
+        "06-home-restored.png"
+      ],
+      "verification": "本机演示设置"
+    },
+    {
+      "id": "HOME-09",
+      "feature": "屏蔽名单入口",
+      "screenshots": [
+        "05-blocked-list.png"
+      ],
+      "verification": "列表状态截图"
+    },
+    {
+      "id": "HOME-10",
+      "feature": "图钉右键菜单中的固定/改名/屏蔽/建组",
+      "screenshots": [
+        "04-home-pinned.png",
+        "05-blocked-list.png",
+        "09-rename-chat-dialog.png",
+        "16-project-member-selection.png"
+      ],
+      "verification": "右键菜单弹层未单独截图；菜单各项结果有实拍"
+    },
+    {
+      "id": "HOME-11",
+      "feature": "顶部、单卡与单聊Token用量",
+      "screenshots": [
+        "15-token-usage.png"
+      ],
+      "verification": "显示合成Usage值；不读取真实日志"
+    },
+    {
+      "id": "CHAT-01",
+      "feature": "新建聊天表单",
+      "screenshots": [
+        "08-new-chat-dialog.png"
+      ],
+      "verification": "表单展示；没有创建或发送"
+    },
+    {
+      "id": "CHAT-02",
+      "feature": "工作目录选择器",
+      "screenshots": [
+        "08-new-chat-dialog.png"
+      ],
+      "verification": "路径字段展示；未打开系统文件选择器"
+    },
+    {
+      "id": "CHAT-03",
+      "feature": "首条消息/创建并发送",
+      "screenshots": [
+        "08-new-chat-dialog.png"
+      ],
+      "verification": "按钮可见，未执行外部发送"
+    },
+    {
+      "id": "CHAT-04",
+      "feature": "修改聊天名称",
+      "screenshots": [
+        "09-rename-chat-dialog.png"
+      ],
+      "verification": "编辑对话框；没有保存到Codex"
+    },
+    {
+      "id": "CHAT-05",
+      "feature": "跳转VS Code入口",
+      "screenshots": [
+        "10-single-chat-view.png"
+      ],
+      "verification": "按钮可见；没有启动外部VS Code"
+    },
+    {
+      "id": "CHAT-06",
+      "feature": "查看文字历史与流式回复显示区",
+      "screenshots": [
+        "10-single-chat-view.png"
+      ],
+      "verification": "合成已完成消息；流式状态另见13"
+    },
+    {
+      "id": "CHAT-07",
+      "feature": "发送消息与Ctrl+Enter",
+      "screenshots": [
+        "10-single-chat-view.png"
+      ],
+      "verification": "输入/发送控件可见，未发送"
+    },
+    {
+      "id": "CHAT-08",
+      "feature": "保留草稿",
+      "screenshots": [
+        "10-single-chat-view.png"
+      ],
+      "verification": "演示草稿可见"
+    },
+    {
+      "id": "CHAT-09",
+      "feature": "停止正在运行的单聊",
+      "screenshots": [
+        "13-single-chat-busy-stop.png"
+      ],
+      "verification": "合成忙碌状态；未中断模型任务"
+    },
+    {
+      "id": "CHAT-10",
+      "feature": "回答Codex文字/选项问题",
+      "screenshots": [
+        "14-answer-question-dialog.png"
+      ],
+      "verification": "问题窗口展示；没有提交答案"
+    },
+    {
+      "id": "CHAT-11",
+      "feature": "聊天字体8–28缩放",
+      "screenshots": [
+        "11-chat-font-min.png",
+        "12-chat-font-max.png"
+      ],
+      "verification": "通过实际字号控件状态截图"
+    },
+    {
+      "id": "GROUP-01",
+      "feature": "从卡片多选成员/右键添加组",
+      "screenshots": [
+        "16-project-member-selection.png"
+      ],
+      "verification": "成员多选UI；鼠标右键菜单本身未截"
+    },
+    {
+      "id": "GROUP-02",
+      "feature": "搜索成员与选择协调者",
+      "screenshots": [
+        "16-project-member-selection.png"
+      ],
+      "verification": "演示选择列表"
+    },
+    {
+      "id": "GROUP-03",
+      "feature": "从已选成员创建项目组",
+      "screenshots": [
+        "17-project-create-selected.png",
+        "35-project-create-success.png"
+      ],
+      "verification": "真正触发组建立UI回调，仅写入临时GroupStore"
+    },
+    {
+      "id": "GROUP-04",
+      "feature": "独立项目组成员/工作目录选择表单",
+      "screenshots": [
+        "17-project-create-selected.png"
+      ],
+      "verification": "成员和目录字段可见；未选系统文件夹"
+    },
+    {
+      "id": "GROUP-05",
+      "feature": "群聊侧栏与项目组切换列表",
+      "screenshots": [
+        "18-project-sidebar.png",
+        "19b-project-list.png",
+        "19c-project-switch.png",
+        "31-project-reopen.png"
+      ],
+      "verification": "隔离项目组保存与切换"
+    },
+    {
+      "id": "GROUP-06",
+      "feature": "成员头像/忙闲状态",
+      "screenshots": [
+        "18-project-sidebar.png",
+        "20-project-active-status.png"
+      ],
+      "verification": "注入合成忙碌成员"
+    },
+    {
+      "id": "GROUP-07",
+      "feature": "成员发言头像和消息记录",
+      "screenshots": [
+        "18-project-sidebar.png"
+      ],
+      "verification": "synthetic thread_id映射"
+    },
+    {
+      "id": "GROUP-08",
+      "feature": "组名/成员/项目路径摘要",
+      "screenshots": [
+        "18-project-sidebar.png"
+      ],
+      "verification": "演示路径为中性占位"
+    },
+    {
+      "id": "GROUP-09",
+      "feature": "群任务输入与发送入口",
+      "screenshots": [
+        "18-project-sidebar.png"
+      ],
+      "verification": "按钮/草稿可见，未发起GroupRun"
+    },
+    {
+      "id": "GROUP-10",
+      "feature": "最多回合设置",
+      "screenshots": [
+        "18-project-sidebar.png"
+      ],
+      "verification": "Spinbox可见"
+    },
+    {
+      "id": "GROUP-11",
+      "feature": "项目组改名",
+      "screenshots": [
+        "19-project-rename-result.png"
+      ],
+      "verification": "调用真实改名UI流程，写入隔离临时存储"
+    },
+    {
+      "id": "GROUP-12",
+      "feature": "停止协作",
+      "screenshots": [
+        "20-project-active-status.png",
+        "21-project-stop-requested.png"
+      ],
+      "verification": "fake Event，不运行协调者/模型"
+    },
+    {
+      "id": "GROUP-13",
+      "feature": "解散项目组确认/结果",
+      "screenshots": [
+        "22-project-delete-confirm.png",
+        "30-project-deleted-demo.png"
+      ],
+      "verification": "实际系统确认窗选择否；隔离演示组另行演示清空"
+    },
+    {
+      "id": "GROUP-14",
+      "feature": "收起/重开群聊侧栏且不停止任务",
+      "screenshots": [
+        "23-sidebar-collapsed.png",
+        "31-project-reopen.png"
+      ],
+      "verification": "隔离active事件保留"
+    },
+    {
+      "id": "GROUP-15",
+      "feature": "成员串行分工/显式转交/最后汇总/预算耗尽",
+      "screenshots": [
+        "18-project-sidebar.png",
+        "20-project-active-status.png"
+      ],
+      "verification": "结构用合成消息呈现；未启动真实GroupRun/Agent"
+    },
+    {
+      "id": "GROUP-16",
+      "feature": "并发组与共享会话排队",
+      "screenshots": [
+        "20-project-active-status.png"
+      ],
+      "verification": "仅模拟单组状态；跨组并发/队列未演示"
+    },
+    {
+      "id": "AVATAR-01",
+      "feature": "44头像稳定会话映射",
+      "screenshots": [
+        "01-home-overview.png",
+        "18-project-sidebar.png"
+      ],
+      "verification": "展示合成头像分配"
+    },
+    {
+      "id": "AVATAR-02",
+      "feature": "忙碌/空闲头像动画",
+      "screenshots": [
+        "01-home-overview.png",
+        "20-project-active-status.png"
+      ],
+      "verification": "截图只呈现运行中的一帧；动画循环本身由测试覆盖"
+    },
+    {
+      "id": "OFFICE-01",
+      "feature": "固定44工位与空位",
+      "screenshots": [
+        "32-office-layout.png"
+      ],
+      "verification": "合成会话"
+    },
+    {
+      "id": "OFFICE-02",
+      "feature": "四间会议室及四座/超员站立",
+      "screenshots": [
+        "32-office-layout.png",
+        "36-office-project-meeting.png"
+      ],
+      "verification": "项目任务用合成状态触发"
+    },
+    {
+      "id": "OFFICE-03",
+      "feature": "三处休息区与独占位置",
+      "screenshots": [
+        "32-office-layout.png"
+      ],
+      "verification": "实际场景图；排座逻辑由test_office覆盖"
+    },
+    {
+      "id": "OFFICE-04",
+      "feature": "办公场景人物与工位选择详情",
+      "screenshots": [
+        "32-office-layout.png",
+        "37-office-member-detail.png"
+      ],
+      "verification": "合成成员"
+    },
+    {
+      "id": "OFFICE-05",
+      "feature": "天气选择/昼夜/时钟",
+      "screenshots": [
+        "33-office-weather-paused.png",
+        "38-office-night-snow.png"
+      ],
+      "verification": "天气为模拟，时间为合成夜景演示"
+    },
+    {
+      "id": "OFFICE-06",
+      "feature": "暂停/恢复漫游",
+      "screenshots": [
+        "33-office-weather-paused.png"
+      ],
+      "verification": "通过真实OfficeView暂停回调"
+    },
+    {
+      "id": "OFFICE-07",
+      "feature": "看手机/接水/闲聊/休息/走动",
+      "screenshots": [
+        "32-office-layout.png",
+        "36-office-project-meeting.png"
+      ],
+      "verification": "状态动画由合成Actors产生；各活动逐一独立动作截图未全覆盖"
+    },
+    {
+      "id": "PRIV-01",
+      "feature": "只读取指定本机Codex目录与设置持久化",
+      "screenshots": [
+        "01-home-overview.png"
+      ],
+      "verification": "UI无法证明读写边界；由代码和单元测试验证"
+    },
+    {
+      "id": "PRIV-02",
+      "feature": "断开连接/错误/待确认状态",
+      "screenshots": [
+        "01-home-overview.png",
+        "13-single-chat-busy-stop.png"
+      ],
+      "verification": "部分状态合成；真实网络故障未触发"
+    },
+    {
+      "id": "PLATFORM-01",
+      "feature": "启动脚本、exe启动、VSCode桥安装/连接",
+      "screenshots": [
+        "05-exe-smoke.png"
+      ],
+      "verification": "EXE烟测截图；桥接安装/重连真实流程未逐项截图"
+    },
+    {
+      "id": "HOME-01a",
+      "feature": "最近6小时筛选",
+      "screenshots": [
+        "02b-home-six-hours.png"
+      ],
+      "verification": "状态由合成时间戳驱动"
+    },
+    {
+      "id": "HOME-01b",
+      "feature": "近3天筛选",
+      "screenshots": [
+        "02c-home-three-days.png"
+      ],
+      "verification": "状态由合成时间戳驱动"
+    },
+    {
+      "id": "HOME-02a",
+      "feature": "最新N条数量输入校验",
+      "screenshots": [
+        "03b-home-limit-validation.png"
+      ],
+      "verification": "0值输入由真实校验回调归一到最小值"
+    },
+    {
+      "id": "HOME-06a",
+      "feature": "取消首页固定",
+      "screenshots": [
+        "04c-home-unpinned.png"
+      ],
+      "verification": "隔离设置下实际切换"
+    },
+    {
+      "id": "GROUP-05a",
+      "feature": "多项目组列表与切换",
+      "screenshots": [
+        "19b-project-list.png",
+        "19c-project-switch.png"
+      ],
+      "verification": "两个隔离演示组间实际切换"
+    },
+    {
+      "id": "APP-05",
+      "feature": "从已打包EXE启动",
+      "screenshots": [
+        "05-exe-smoke.png"
+      ],
+      "verification": "从历史交付中的PyInstaller烟测截图复用；空Codex演示存储"
+    },
+    {
+      "id": "APP-06",
+      "feature": "有协作任务时退出保护确认",
+      "screenshots": [
+        "24b-app-close-warning.png"
+      ],
+      "verification": "通过系统确认窗选否；演示程序未退出"
+    },
+    {
+      "id": "APP-07",
+      "feature": "键盘快捷键提示和导航",
+      "screenshots": [
+        "01-home-overview.png",
+        "10-single-chat-view.png"
+      ],
+      "verification": "快捷键标注可见；没有调用外部链接"
+    },
+    {
+      "id": "HOME-12",
+      "feature": "列表滚动和键盘上下移动",
+      "screenshots": [
+        "01-home-overview.png",
+        "25-window-resize.png"
+      ],
+      "verification": "列表与滚动条可见；滚动行为有自动化覆盖"
+    },
+    {
+      "id": "HOME-13",
+      "feature": "归档和子Agent不占首页列表",
+      "screenshots": [
+        "01-home-overview.png"
+      ],
+      "verification": "由本地Store过滤规则确保；合成截图不包含这类真实会话"
+    },
+    {
+      "id": "CHAT-12",
+      "feature": "复制草稿",
+      "screenshots": [
+        "10-single-chat-view.png"
+      ],
+      "verification": "文字草稿和复制按钮可见；没有访问剪贴板"
+    },
+    {
+      "id": "CHAT-13",
+      "feature": "流式回复显示区和本轮完成状态",
+      "screenshots": [
+        "13-single-chat-busy-stop.png"
+      ],
+      "verification": "演示运行状态；未发出模型流式请求"
+    },
+    {
+      "id": "CHAT-14",
+      "feature": "跳转VS Code指定会话",
+      "screenshots": [
+        "10-single-chat-view.png"
+      ],
+      "verification": "外部启动按钮可见；为保持隔离没有执行跳转"
+    },
+    {
+      "id": "GROUP-17",
+      "feature": "搜索组员名称/目录/ID",
+      "screenshots": [
+        "16-project-member-selection.png"
+      ],
+      "verification": "合成会话列表和选中结果"
+    },
+    {
+      "id": "GROUP-18",
+      "feature": "至少两人与协调者选择",
+      "screenshots": [
+        "16-project-member-selection.png"
+      ],
+      "verification": "多选三个演示成员并展示协调者"
+    },
+    {
+      "id": "GROUP-19",
+      "feature": "项目工作目录和浏览入口",
+      "screenshots": [
+        "17-project-create-selected.png"
+      ],
+      "verification": "使用C:\\DEMO\\PROJECT演示字段；文件选择器未访问真实目录"
+    },
+    {
+      "id": "GROUP-20",
+      "feature": "收起后保存草稿并重开恢复",
+      "screenshots": [
+        "18-project-sidebar.png",
+        "23-sidebar-collapsed.png",
+        "31-project-reopen.png"
+      ],
+      "verification": "草稿存在隔离GroupStore；重开后恢复"
+    },
+    {
+      "id": "OFFICE-08",
+      "feature": "休息区、茶水区漫游与休息位",
+      "screenshots": [
+        "32-office-layout.png",
+        "36-office-project-meeting.png"
+      ],
+      "verification": "人物状态为程序模拟，位置锁定逻辑通过test_office验证"
+    }
+  ]
+}

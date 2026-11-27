@@ -2,7 +2,7 @@
 
 ![Codex 像素哨塔：Windows 本机会话看板](release_materials/github-cover.png)
 
-Windows 桌面像素风 Codex 会话看板。可在 [Releases](../../releases/latest) 下载单文件 EXE；功能详见[功能说明](docs/功能说明.md)，安装及构建详见[部署说明](docs/部署与发布.md)。[宣传文案和隔离演示截图](release_materials/中文宣传文案.md)均使用合成消息，不含真实聊天。
+Windows 桌面像素风 Codex 会话看板。可在 [Releases](../../releases/latest) 下载单文件 EXE；[功能说明逐项列出所有功能并为每项配运行截图](docs/功能说明.md)，安装及构建详见[部署说明](docs/部署与发布.md)。[宣传文案和隔离演示截图](release_materials/中文宣传文案.md)均使用合成消息，不含真实聊天。
 
 一个 Minecraft 风格的 Windows 悬浮窗，用来同时看几条 Codex 聊天在做什么。普通使用者可下载 GitHub Release 中的 `CodexPixelWatchtower.exe`，无需单独安装 Python；也可用 Python 3.10+ 运行源码：安装时需包含 Tkinter，无需第三方包。双击 `启动哨塔.cmd` 启动源码版。
 
