@@ -4,6 +4,8 @@
 
 Windows 桌面像素风 Codex 会话看板。可在 [Releases](../../releases/latest) 下载单文件 EXE；[功能说明逐项列出所有功能并为每项配运行截图](docs/功能说明.md)，安装及构建详见[部署说明](docs/部署与发布.md)。[宣传文案和隔离演示截图](release_materials/中文宣传文案.md)均使用合成消息，不含真实聊天。
 
+[下载 68 秒竖屏功能总览](../../releases/download/v1.0.2/CodexPixelWatchtower_Douyin_Overview.mp4)
+
 **[下载 Windows EXE](https://github.com/Steven595/codex-pixel-watchtower/releases/latest) · [查看全部 72 项功能与逐项截图](docs/功能说明.md)**
 
 ## 界面预览

@@ -11,7 +11,7 @@
       "caption": "首页：合成会话列表、运行态、待审批、头像动画及基本操作",
       "width": 620,
       "height": 790,
-      "bytes": 55880,
+      "bytes": 56006,
       "features": [
         "APP-01",
         "HOME-03",
@@ -30,7 +30,7 @@
       "caption": "首页筛选：最近1小时活动会话",
       "width": 620,
       "height": 790,
-      "bytes": 55925,
+      "bytes": 56006,
       "features": [
         "HOME-01"
       ]
@@ -40,7 +40,7 @@
       "caption": "首页筛选：最近6小时",
       "width": 620,
       "height": 790,
-      "bytes": 55944,
+      "bytes": 56068,
       "features": [
         "HOME-01",
         "HOME-01a"
@@ -51,7 +51,7 @@
       "caption": "首页筛选：最近3天",
       "width": 620,
       "height": 790,
-      "bytes": 55859,
+      "bytes": 55976,
       "features": [
         "HOME-01",
         "HOME-01b"
@@ -62,7 +62,7 @@
       "caption": "首页筛选：最新N条和上限设置",
       "width": 620,
       "height": 790,
-      "bytes": 55370,
+      "bytes": 55494,
       "features": [
         "HOME-02"
       ]
@@ -72,7 +72,7 @@
       "caption": "最新N条数量输入边界校验",
       "width": 620,
       "height": 790,
-      "bytes": 29182,
+      "bytes": 29340,
       "features": [
         "HOME-02",
         "HOME-02a"
@@ -83,7 +83,7 @@
       "caption": "首页固定会话：固定项置顶并保持可见",
       "width": 620,
       "height": 790,
-      "bytes": 56030,
+      "bytes": 56156,
       "features": [
         "HOME-06",
         "HOME-10"
@@ -94,7 +94,7 @@
       "caption": "首页取消固定：恢复按最近活动排序",
       "width": 620,
       "height": 790,
-      "bytes": 55748,
+      "bytes": 55829,
       "features": [
         "HOME-06",
         "HOME-06a"
@@ -105,7 +105,7 @@
       "caption": "屏蔽名单：恢复会话入口",
       "width": 620,
       "height": 790,
-      "bytes": 29918,
+      "bytes": 30041,
       "features": [
         "HOME-07",
         "HOME-09",
@@ -117,7 +117,7 @@
       "caption": "恢复会话后回到首页列表",
       "width": 620,
       "height": 790,
-      "bytes": 55637,
+      "bytes": 55800,
       "features": [
         "HOME-08"
       ]
@@ -127,7 +127,7 @@
       "caption": "阻塞式问题：标题旁等待回答提示",
       "width": 620,
       "height": 790,
-      "bytes": 55637,
+      "bytes": 55762,
       "features": [
         "HOME-05"
       ]
@@ -160,7 +160,7 @@
       "caption": "内嵌单聊：历史文字、VS Code入口、草稿和放大字体",
       "width": 920,
       "height": 810,
-      "bytes": 33808,
+      "bytes": 33956,
       "features": [
         "CHAT-05",
         "CHAT-06",
@@ -176,7 +176,7 @@
       "caption": "聊天字体缩放：最小字号8",
       "width": 920,
       "height": 810,
-      "bytes": 30053,
+      "bytes": 30206,
       "features": [
         "CHAT-11"
       ]
@@ -186,7 +186,7 @@
       "caption": "聊天字体缩放：最大字号28",
       "width": 920,
       "height": 810,
-      "bytes": 51810,
+      "bytes": 51962,
       "features": [
         "CHAT-11"
       ]
@@ -196,7 +196,7 @@
       "caption": "单聊运行态：停止按钮和运行提示；未触发真实停止",
       "width": 920,
       "height": 810,
-      "bytes": 33711,
+      "bytes": 33863,
       "features": [
         "CHAT-09",
         "PRIV-02",
@@ -218,7 +218,7 @@
       "caption": "Token用量：全局汇总、单会话采样速率与当日用量",
       "width": 920,
       "height": 810,
-      "bytes": 60890,
+      "bytes": 61090,
       "features": [
         "HOME-11"
       ]
@@ -254,7 +254,7 @@
       "caption": "项目组表单提交后的新建侧栏；组存储仅用隔离临时目录",
       "width": 951,
       "height": 810,
-      "bytes": 82716,
+      "bytes": 82828,
       "features": [
         "GROUP-03"
       ]
@@ -264,7 +264,7 @@
       "caption": "群聊侧栏：成员头像/忙闲、角色消息头像、转交记录和任务编辑区",
       "width": 1390,
       "height": 910,
-      "bytes": 124131,
+      "bytes": 125150,
       "features": [
         "GROUP-05",
         "GROUP-06",
@@ -282,7 +282,7 @@
       "caption": "项目组改名后：新组名在侧栏、会话和房间列表同步显示",
       "width": 1390,
       "height": 910,
-      "bytes": 124849,
+      "bytes": 125863,
       "features": [
         "GROUP-11"
       ]
@@ -292,7 +292,7 @@
       "caption": "多个临时项目组的侧栏列表",
       "width": 1390,
       "height": 910,
-      "bytes": 126100,
+      "bytes": 127222,
       "features": [
         "GROUP-05",
         "GROUP-05a"
@@ -303,7 +303,7 @@
       "caption": "切换到另一个项目组会话",
       "width": 1390,
       "height": 910,
-      "bytes": 102737,
+      "bytes": 103149,
       "features": [
         "GROUP-05",
         "GROUP-05a"
@@ -314,7 +314,7 @@
       "caption": "项目组任务运行态：组名、成员忙闲、停止协作入口（合成状态）",
       "width": 1390,
       "height": 910,
-      "bytes": 125733,
+      "bytes": 126840,
       "features": [
         "GROUP-06",
         "GROUP-12",
@@ -328,7 +328,7 @@
       "caption": "停止协作：停止后续派发提示（仅设置本地演示事件）",
       "width": 1390,
       "height": 910,
-      "bytes": 125983,
+      "bytes": 127089,
       "features": [
         "GROUP-12"
       ]
@@ -358,7 +358,7 @@
       "caption": "收起群聊侧栏：回到首页，演示任务不触发发送",
       "width": 823,
       "height": 910,
-      "bytes": 68098,
+      "bytes": 68200,
       "features": [
         "GROUP-14",
         "GROUP-20"
@@ -369,7 +369,7 @@
       "caption": "窗口置顶切换后的置顶按钮状态",
       "width": 823,
       "height": 910,
-      "bytes": 68062,
+      "bytes": 68179,
       "features": [
         "APP-02"
       ]
@@ -379,7 +379,7 @@
       "caption": "窗口尺寸调整后的自适应首页",
       "width": 760,
       "height": 880,
-      "bytes": 64669,
+      "bytes": 64757,
       "features": [
         "APP-03",
         "HOME-12"
@@ -390,7 +390,7 @@
       "caption": "折叠悬浮窗：紧凑标题栏",
       "width": 760,
       "height": 92,
-      "bytes": 8401,
+      "bytes": 8526,
       "features": [
         "APP-04"
       ]
@@ -400,7 +400,7 @@
       "caption": "展开窗口：恢复主界面",
       "width": 760,
       "height": 880,
-      "bytes": 64702,
+      "bytes": 64784,
       "features": [
         "APP-04"
       ]
@@ -410,7 +410,7 @@
       "caption": "最新N条：上限6条状态",
       "width": 760,
       "height": 880,
-      "bytes": 64409,
+      "bytes": 64469,
       "features": [
         "HOME-02"
       ]
@@ -420,7 +420,7 @@
       "caption": "最近3小时筛选",
       "width": 760,
       "height": 880,
-      "bytes": 64785,
+      "bytes": 64962,
       "features": [
         "HOME-01"
       ]
@@ -430,7 +430,7 @@
       "caption": "真实解散回调移除隔离组；另一个演示组保留",
       "width": 1487,
       "height": 880,
-      "bytes": 98472,
+      "bytes": 98786,
       "features": [
         "GROUP-13"
       ]
@@ -440,7 +440,7 @@
       "caption": "重开侧栏恢复剩余项目组及草稿",
       "width": 1487,
       "height": 880,
-      "bytes": 98493,
+      "bytes": 98816,
       "features": [
         "GROUP-05",
         "GROUP-14",
@@ -452,7 +452,7 @@
       "caption": "模拟办公室：44工位、四间会议室、三处休息区",
       "width": 1380,
       "height": 980,
-      "bytes": 132345,
+      "bytes": 132572,
       "features": [
         "OFFICE-01",
         "OFFICE-02",
@@ -467,7 +467,7 @@
       "caption": "办公室天气选择、昼夜窗景、数码时钟与漫游暂停",
       "width": 1380,
       "height": 980,
-      "bytes": 132701,
+      "bytes": 132779,
       "features": [
         "OFFICE-05",
         "OFFICE-06"
@@ -478,7 +478,7 @@
       "caption": "项目组任务运行时成员进入会议室；五人参会显示四座加站立位（合成状态）",
       "width": 1380,
       "height": 980,
-      "bytes": 133106,
+      "bytes": 133227,
       "features": [
         "OFFICE-02",
         "OFFICE-07",
@@ -490,7 +490,7 @@
       "caption": "点击工位查看成员聊天名称、状态和项目组",
       "width": 1380,
       "height": 980,
-      "bytes": 131675,
+      "bytes": 131789,
       "features": [
         "OFFICE-04"
       ]
@@ -500,7 +500,7 @@
       "caption": "办公室夜景与雪天气外观（本地时间视觉演示）",
       "width": 1380,
       "height": 980,
-      "bytes": 131745,
+      "bytes": 131934,
       "features": [
         "OFFICE-05"
       ]
@@ -510,7 +510,7 @@
       "caption": "已打包PyInstaller EXE启动烟测界面；隔离空Codex存储",
       "width": 420,
       "height": 550,
-      "bytes": 25033,
+      "bytes": 24974,
       "source": "release_materials/screenshots.json",
       "features": [
         "PLATFORM-01",

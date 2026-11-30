@@ -124,9 +124,11 @@ class Watchtower:
         self.avatar_items = []
         self.avatar_job = None
         self.root.title("Codex 像素哨塔")
-        icon = Path(__file__).resolve().parent / "assets" / "watchtower.ico"
+        assets = Path(__file__).resolve().parent / "assets"
+        icon = assets / "watchtower.ico"
         if os.name == "nt" and icon.is_file():
             self.root.iconbitmap(default=str(icon))
+        self.header_icon = tk.PhotoImage(master=root, file=str(assets / "watchtower.png")).subsample(5)
         self.root.configure(bg=DARK)
         self.root.overrideredirect(True)
         self.root.resizable(True, True)
@@ -370,19 +372,7 @@ class Watchtower:
                 if rng.random() < .53:
                     colors = ("#4c782b", "#659937", "#80b749") if y < 12 else ("#33281e", "#483627", "#5e4330")
                     c.create_rectangle(x, y, x+5, y+4, fill=rng.choice(colors), outline="")
-        # A hand-drawn grass block, rendered at an integer pixel scale.
-        pixels = (
-            "....aaa.....", "..aabbbba...", ".abbabcbbba.", "abbbcbabbcca",
-            "abbcbbabbbda", "aefggeehhgda", "aegeffgghhda", "aegggfghhgda",
-            "aefgffhhhdda", ".aeffghddda.", "..aeehddaa..", "....aaaa....",
-        )
-        palette = dict(zip("abcdefgh", ("#111a13", "#88c44a", "#579a33", "#513421",
-                                                "#a06b3f", "#82502f", "#bd8655", "#684427")))
-        for y, row in enumerate(pixels):
-            for x, color in enumerate(row):
-                if color in palette:
-                    c.create_rectangle(12+x*4, 16+y*4, 16+x*4, 20+y*4,
-                                       fill=palette[color], outline="")
+        c.create_image(10, 13, image=self.header_icon, anchor="nw")
         title = self.fit("Codex 像素哨塔", width-197,
                          font.Font(root=self.root, family="Microsoft YaHei UI", size=15, weight="bold"))
         c.create_text(71, 32, anchor="w", text=title, fill="#0a110a",

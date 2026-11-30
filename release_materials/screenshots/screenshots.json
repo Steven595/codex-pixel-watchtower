@@ -7,32 +7,25 @@
       "file": "01-home.png",
       "width": 520,
       "height": 690,
-      "bytes": 49841
+      "bytes": 49962
     },
     {
       "file": "02-chat-zoom.png",
       "width": 900,
       "height": 820,
-      "bytes": 43427
+      "bytes": 43567
     },
     {
       "file": "03-project-sidebar.png",
       "width": 1380,
       "height": 900,
-      "bytes": 131087
+      "bytes": 130624
     },
     {
       "file": "04-office.png",
       "width": 1380,
       "height": 980,
-      "bytes": 126571
-    },
-    {
-      "file": "05-exe-smoke.png",
-      "width": 420,
-      "height": 550,
-      "bytes": 25033,
-      "source": "Packaged PyInstaller EXE; launched with isolated empty Codex SQLite schema; no real chats or messages."
+      "bytes": 126317
     }
   ]
 }

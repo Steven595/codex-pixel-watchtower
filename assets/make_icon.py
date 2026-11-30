@@ -40,18 +40,13 @@ def make():
     draw.rectangle((45, 24, 48, 27), fill="#56912f")
     draw.rectangle((19, 23, 22, 24), fill="#a9df65")
 
-    # Codex's installed extension mark becomes the glowing tower window.
-    draw.rectangle((21, 28, 42, 51), fill=outline)
-    draw.rectangle((22, 29, 41, 50), fill="#283e25")
-    source = Image.open(HERE / "codex-mark-source.png").convert("RGBA")
-    # This installed asset has a solid black background, so use its luminance as the mask.
-    silhouette = source.convert("L")
-    silhouette = silhouette.crop(silhouette.getbbox()).resize((18, 18), Image.Resampling.LANCZOS)
-    mask = silhouette.point(lambda value: 255 if value >= 100 else 0)
-    mint = Image.new("RGBA", mask.size, "#d9ffb4")
-    mint.putalpha(mask)
-    image.alpha_composite(mint, (23, 31))
-    draw = ImageDraw.Draw(image)
+    # A recessed, lit watch window preserves the tower silhouette at small sizes.
+    draw.rectangle((26, 31, 37, 47), fill=outline)
+    draw.rectangle((28, 29, 35, 33), fill=outline)
+    draw.rectangle((29, 32, 34, 35), fill="#a9df65")
+    draw.rectangle((28, 35, 35, 45), fill="#c8ed87")
+    draw.rectangle((28, 41, 35, 45), fill="#88b551")
+    draw.rectangle((25, 47, 38, 48), fill="#a5ae92")
     draw.rectangle((13, 55, 50, 58), fill="#8c967d")
     draw.line((13, 55, 50, 55), fill="#b5bfa2")
     draw.rectangle((13, 59, 50, 59), fill="#3d4a32")
